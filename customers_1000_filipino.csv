@@ -1,0 +1,1001 @@
+Customer ID,Name,Gender,Age,City,Region,Annual Income (PHP thousands),Spending Score (1-100),Purchases per Year,Average Basket (PHP),Online Share (%),Days Since Last Purchase,Favorite Channel,Payment Method,Peak Shopping Season
+C0001,Althea Ramos,Female,29,Zamboanga City,Zamboanga Peninsula,1308,83,33,4036,42,1,Sari-sari store,Cash,Payday (15th and 30th)
+C0002,Joshua Abad,Male,24,Cebu City,Central Visayas,228,80,33,519,56,13,Sari-sari store,GCash,Payday (15th and 30th)
+C0003,Camille Abad,Female,45,Iloilo City,Western Visayas,1020,25,9,2554,26,80,TikTok Shop,Credit card,Christmas (ber months)
+C0004,Mark Aquino,Male,23,Cagayan de Oro,Northern Mindanao,158,63,34,560,77,10,Lazada,Cash on delivery,Christmas (ber months)
+C0005,Divina Salazar,Female,33,San Fernando,Central Luzon,1329,100,25,2815,63,18,Shopee,Cash on delivery,Payday (15th and 30th)
+C0006,Miguel Aquino,Male,25,Tacloban City,Eastern Visayas,120,68,41,564,64,10,Lazada,GCash,Back to school
+C0007,Renato Villanueva,Male,22,Davao City,Davao,177,75,37,416,68,11,Shopee,Cash on delivery,Payday (15th and 30th)
+C0008,Rodel Dela Cruz,Male,42,Calamba,Calabarzon,1092,40,10,3327,14,110,Palengke,Cash,Payday (15th and 30th)
+C0009,Rowena Bautista,Female,66,Daet,Bicol,248,29,10,337,14,20,Puregold,GCash,Town fiesta
+C0010,Jericho Mendoza,Male,49,Lucena City,Calabarzon,1080,20,10,2818,34,72,Lazada,Cash on delivery,Christmas (ber months)
+C0011,Jericho Navarro,Male,63,Lucena City,Calabarzon,360,29,17,625,5,51,Puregold,Cash,Town fiesta
+C0012,Divina Salazar,Female,51,Cagayan de Oro,Northern Mindanao,271,30,18,592,4,46,Puregold,Cash,Payday (15th and 30th)
+C0013,Joy Reyes,Female,27,Cagayan de Oro,Northern Mindanao,219,68,52,661,75,11,Shopee,GCash,Payday (15th and 30th)
+C0014,Mark Salazar,Male,51,Daet,Bicol,166,27,10,879,20,60,Puregold,Cash,Town fiesta
+C0015,Arnel Abad,Male,25,Baguio City,Cordillera,244,72,43,732,74,11,Lazada,GCash,Christmas (ber months)
+C0016,Joy Aquino,Female,46,Davao City,Davao,878,29,15,2161,33,51,SM Mall,Cash,Payday (15th and 30th)
+C0017,Christian Reyes,Male,60,Naga City,Bicol,901,37,9,2030,31,77,Palengke,Cash,Payday (15th and 30th)
+C0018,Kristine Navarro,Female,53,Tacloban City,Eastern Visayas,1037,35,6,3027,47,106,SM Mall,Debit card,Payday (15th and 30th)
+C0019,Arnel Garcia,Male,58,Naga City,Bicol,412,41,19,1545,48,26,Shopee,Credit card,Double-date sales
+C0020,Liza Flores,Female,43,Baguio City,Cordillera,577,54,21,945,41,39,TikTok Shop,Credit card,Christmas (ber months)
+C0021,Paolo Villanueva,Male,43,Davao City,Davao,618,54,19,823,51,15,Shopee,GCash,Payday (15th and 30th)
+C0022,Rowena Flores,Female,27,Lucena City,Calabarzon,201,59,36,659,81,12,TikTok Shop,GCash,Payday (15th and 30th)
+C0023,Nathaniel Garcia,Male,66,Quezon City,NCR,417,33,8,722,11,35,Sari-sari store,GCash,Payday (15th and 30th)
+C0024,Joshua Aquino,Male,43,Lucena City,Calabarzon,500,62,17,1261,40,18,Sari-sari store,Cash,Payday (15th and 30th)
+C0025,Kristine Dela Cruz,Female,59,Iloilo City,Western Visayas,282,35,12,494,20,46,Puregold,Debit card,Christmas (ber months)
+C0026,Nathaniel Flores,Male,65,Calamba,Calabarzon,252,27,10,570,13,52,Puregold,Cash,Payday (15th and 30th)
+C0027,Mark Bautista,Male,19,Zamboanga City,Zamboanga Peninsula,348,79,44,604,71,13,Lazada,GCash,Christmas (ber months)
+C0028,Angelica Macaraeg,Female,57,Manila,NCR,1031,30,14,2769,19,88,Sari-sari store,Cash,Payday (15th and 30th)
+C0029,Paolo Mendoza,Male,32,Baguio City,Cordillera,1066,95,35,3770,59,12,TikTok Shop,GCash,Back to school
+C0030,Renato Mendoza,Male,46,Baguio City,Cordillera,928,79,32,2783,61,20,TikTok Shop,Maya,Payday (15th and 30th)
+C0031,Jasmine Garcia,Female,25,San Fernando,Central Luzon,183,71,38,667,72,17,Lazada,GCash,Double-date sales
+C0032,Paolo Reyes,Male,63,San Fernando,Central Luzon,429,31,13,664,19,29,SM Mall,GCash,Christmas (ber months)
+C0033,Rodel Ramos,Male,28,Baguio City,Cordillera,256,76,37,800,78,22,Shopee,GCash,Payday (15th and 30th)
+C0034,Dindo Salazar,Male,55,Zamboanga City,Zamboanga Peninsula,539,28,18,538,9,63,Palengke,Cash,Payday (15th and 30th)
+C0035,Paolo Navarro,Male,39,Davao City,Davao,933,81,41,3107,62,21,Lazada,GCash,Payday (15th and 30th)
+C0036,Divina Bautista,Female,51,Tacloban City,Eastern Visayas,473,47,30,1691,38,23,Sari-sari store,Cash,Payday (15th and 30th)
+C0037,Mark Cruz,Male,50,Iloilo City,Western Visayas,965,24,5,2623,42,57,Puregold,Cash,Payday (15th and 30th)
+C0038,Juan Mendoza,Male,30,Cebu City,Central Visayas,397,54,15,1328,45,30,SM Mall,Cash,Christmas (ber months)
+C0039,Andrea Salazar,Female,55,Quezon City,NCR,307,33,13,838,14,52,Palengke,GCash,Payday (15th and 30th)
+C0040,Liza Aquino,Female,55,Zamboanga City,Zamboanga Peninsula,202,20,10,627,10,79,Sari-sari store,Cash,Payday (15th and 30th)
+C0041,Carlo Panganiban,Male,34,Manila,NCR,1071,76,35,3045,38,23,Shopee,GCash,Christmas (ber months)
+C0042,Joshua Flores,Male,46,Calamba,Calabarzon,1015,19,9,3068,12,74,Palengke,GCash,Christmas (ber months)
+C0043,Rhea Flores,Female,27,Davao City,Davao,216,81,46,771,73,1,TikTok Shop,GCash,Payday (15th and 30th)
+C0044,Renato Salazar,Male,43,Legazpi City,Bicol,1284,73,19,2365,62,6,TikTok Shop,Cash on delivery,Christmas (ber months)
+C0045,Paolo Salazar,Male,27,Davao City,Davao,173,67,21,808,64,8,Shopee,Credit card,Back to school
+C0046,Juan Villanueva,Male,32,Cebu City,Central Visayas,356,54,15,1329,34,53,Puregold,Cash,Christmas (ber months)
+C0047,Christian Garcia,Male,48,Naga City,Bicol,600,50,26,565,42,24,TikTok Shop,GCash,Christmas (ber months)
+C0048,Nathaniel Ramos,Male,38,Daet,Bicol,550,47,22,735,49,60,Palengke,GCash,Christmas (ber months)
+C0049,Angelica Aquino,Female,39,Manila,NCR,507,63,21,1170,51,38,Shopee,Maya,Christmas (ber months)
+C0050,Jose Cruz,Male,48,Daet,Bicol,1070,13,9,1843,26,41,TikTok Shop,Credit card,Christmas (ber months)
+C0051,Paolo Ramos,Male,42,Legazpi City,Bicol,550,52,18,1100,37,38,Palengke,Debit card,Payday (15th and 30th)
+C0052,Christian Flores,Male,30,Baguio City,Cordillera,522,64,22,882,42,41,Sari-sari store,GCash,Payday (15th and 30th)
+C0053,Joy Cruz,Female,47,Zamboanga City,Zamboanga Peninsula,1233,27,8,3696,30,74,Palengke,Cash,Payday (15th and 30th)
+C0054,Renato Cruz,Male,23,Manila,NCR,440,47,13,832,39,49,TikTok Shop,Cash on delivery,Double-date sales
+C0055,Liza Bautista,Female,53,Davao City,Davao,780,43,9,1330,33,42,Sari-sari store,Cash,Payday (15th and 30th)
+C0056,Althea Mendoza,Female,26,Cagayan de Oro,Northern Mindanao,589,38,28,1025,42,49,Shopee,GCash,Payday (15th and 30th)
+C0057,Nathaniel Macaraeg,Male,49,Davao City,Davao,933,23,8,2665,36,60,SM Mall,Cash,Christmas (ber months)
+C0058,Jasmine Santos,Female,41,Cebu City,Central Visayas,1211,74,35,2657,66,11,Shopee,Maya,Christmas (ber months)
+C0059,Juan Bautista,Male,29,Manila,NCR,1347,27,10,2948,22,70,Puregold,Debit card,Back to school
+C0060,Ramon Cruz,Male,37,Baguio City,Cordillera,519,43,23,1060,43,35,TikTok Shop,Credit card,Payday (15th and 30th)
+C0061,Althea Aquino,Female,23,Calamba,Calabarzon,756,77,33,3540,74,17,Shopee,GCash,Payday (15th and 30th)
+C0062,Divina Santos,Female,24,Baguio City,Cordillera,185,72,42,798,69,15,TikTok Shop,Cash on delivery,Payday (15th and 30th)
+C0063,Angelica Aquino,Female,31,Quezon City,NCR,1167,76,23,2527,58,22,Shopee,GCash,Christmas (ber months)
+C0064,Mark Cruz,Male,29,Calamba,Calabarzon,1279,90,33,3673,73,25,Lazada,GCash,Payday (15th and 30th)
+C0065,Juan Garcia,Male,35,Zamboanga City,Zamboanga Peninsula,1260,80,28,3005,61,16,Palengke,Cash,Christmas (ber months)
+C0066,Andrea Abad,Female,56,Daet,Bicol,826,17,2,2408,48,93,Puregold,Cash,Town fiesta
+C0067,Joy Bautista,Female,51,Naga City,Bicol,894,32,6,2953,23,104,Palengke,Cash,Payday (15th and 30th)
+C0068,Camille Flores,Female,38,Legazpi City,Bicol,963,81,33,2525,56,15,SM Mall,GCash,Town fiesta
+C0069,Mark Ramos,Male,25,Zamboanga City,Zamboanga Peninsula,258,79,41,834,68,1,Lazada,Credit card,Payday (15th and 30th)
+C0070,Renato Ramos,Male,68,Iloilo City,Western Visayas,363,9,15,727,16,60,Puregold,Debit card,Christmas (ber months)
+C0071,Jericho Abad,Male,63,Cagayan de Oro,Northern Mindanao,294,36,7,833,14,32,Palengke,Cash,Back to school
+C0072,Bea Cruz,Female,55,Calamba,Calabarzon,938,13,4,3449,45,58,TikTok Shop,Cash on delivery,Back to school
+C0073,Rodel Panganiban,Male,44,Iloilo City,Western Visayas,513,42,18,1085,33,44,SM Mall,GCash,Christmas (ber months)
+C0074,Jasmine Panganiban,Female,33,Quezon City,NCR,1179,97,33,2955,53,18,Sari-sari store,Cash,Back to school
+C0075,Arnel Navarro,Male,31,Baguio City,Cordillera,1179,86,30,2944,67,27,Shopee,Maya,Payday (15th and 30th)
+C0076,Rowena Santos,Female,68,Daet,Bicol,191,39,18,659,17,10,Palengke,Cash,Payday (15th and 30th)
+C0077,Maria Flores,Female,48,Cebu City,Central Visayas,519,52,19,655,48,25,Lazada,GCash,Christmas (ber months)
+C0078,Althea Castillo,Female,21,Davao City,Davao,197,57,38,715,73,10,TikTok Shop,GCash,Christmas (ber months)
+C0079,Liza Salazar,Female,27,Cebu City,Central Visayas,393,88,45,833,72,7,Sari-sari store,GCash,Payday (15th and 30th)
+C0080,Dindo Bautista,Male,54,Legazpi City,Bicol,930,13,5,2827,24,70,SM Mall,Cash,Christmas (ber months)
+C0081,Jose Macaraeg,Male,40,San Fernando,Central Luzon,640,41,30,1359,43,43,Sari-sari store,Cash,Payday (15th and 30th)
+C0082,Maria Manalo,Female,37,Lucena City,Calabarzon,986,87,28,3112,62,10,TikTok Shop,GCash,Town fiesta
+C0083,Mark Cruz,Male,38,Zamboanga City,Zamboanga Peninsula,425,39,27,1523,41,34,SM Mall,Debit card,Payday (15th and 30th)
+C0084,Joshua Mendoza,Male,43,Cagayan de Oro,Northern Mindanao,604,45,21,1218,40,41,TikTok Shop,Maya,Double-date sales
+C0085,Joshua Santos,Male,40,Legazpi City,Bicol,945,25,7,2892,32,62,Puregold,Cash,Payday (15th and 30th)
+C0086,Divina Abad,Female,23,Baguio City,Cordillera,257,65,43,657,63,10,Lazada,Cash on delivery,Payday (15th and 30th)
+C0087,Miguel Panganiban,Male,22,Zamboanga City,Zamboanga Peninsula,274,57,48,752,72,10,Shopee,GCash,Payday (15th and 30th)
+C0088,Althea Macaraeg,Female,33,Davao City,Davao,875,81,36,3260,54,15,Shopee,Credit card,Payday (15th and 30th)
+C0089,Paolo Flores,Male,53,Iloilo City,Western Visayas,1242,27,10,2053,41,126,TikTok Shop,GCash,Christmas (ber months)
+C0090,Andrea Flores,Female,49,Cebu City,Central Visayas,551,54,15,966,48,37,Shopee,Cash on delivery,Payday (15th and 30th)
+C0091,Andrea Navarro,Female,32,Daet,Bicol,925,33,10,3084,2,58,SM Mall,GCash,Payday (15th and 30th)
+C0092,Liza Castillo,Female,29,Tacloban City,Eastern Visayas,249,78,30,218,95,18,Shopee,Cash on delivery,Christmas (ber months)
+C0093,Kristine Macaraeg,Female,30,Baguio City,Cordillera,968,85,33,3435,65,14,Shopee,Maya,Town fiesta
+C0094,Nathaniel Castillo,Male,23,Naga City,Bicol,1027,83,27,3453,52,5,TikTok Shop,GCash,Payday (15th and 30th)
+C0095,Andrea Villanueva,Female,33,Calamba,Calabarzon,643,56,28,1230,56,46,SM Mall,Cash,Christmas (ber months)
+C0096,Paolo Dela Cruz,Male,26,San Fernando,Central Luzon,381,73,30,716,80,10,Shopee,Cash on delivery,Payday (15th and 30th)
+C0097,Jasmine Santos,Female,25,Iloilo City,Western Visayas,632,57,21,1026,57,36,TikTok Shop,GCash,Payday (15th and 30th)
+C0098,Paolo Salazar,Male,25,Baguio City,Cordillera,295,63,48,723,80,9,Shopee,GCash,Christmas (ber months)
+C0099,Christian Navarro,Male,54,Cebu City,Central Visayas,383,31,18,1151,20,9,Palengke,Cash,Payday (15th and 30th)
+C0100,Arnel Ramos,Male,47,Cagayan de Oro,Northern Mindanao,912,26,13,2757,43,52,SM Mall,Debit card,Payday (15th and 30th)
+C0101,Bea Manalo,Female,36,Iloilo City,Western Visayas,972,79,28,2890,55,6,Puregold,Cash,Payday (15th and 30th)
+C0102,Althea Salazar,Female,19,Quezon City,NCR,175,77,37,599,68,12,Lazada,GCash,Christmas (ber months)
+C0103,Jose Villanueva,Male,36,Cebu City,Central Visayas,578,51,22,1414,31,55,Shopee,GCash,Town fiesta
+C0104,Joy Reyes,Female,32,San Fernando,Central Luzon,867,73,42,2859,54,20,Lazada,Cash on delivery,Christmas (ber months)
+C0105,Camille Cruz,Female,35,Naga City,Bicol,786,75,29,3060,69,13,TikTok Shop,GCash,Christmas (ber months)
+C0106,Arnel Bautista,Male,60,Daet,Bicol,320,28,17,508,15,36,Puregold,GCash,Payday (15th and 30th)
+C0107,Rowena Mendoza,Female,27,Cebu City,Central Visayas,305,72,38,682,67,11,TikTok Shop,Credit card,Payday (15th and 30th)
+C0108,Dindo Aquino,Male,38,Quezon City,NCR,1029,21,7,2483,21,53,Puregold,Cash,Payday (15th and 30th)
+C0109,Rhea Panganiban,Female,44,San Fernando,Central Luzon,929,11,9,2013,18,62,Puregold,GCash,Back to school
+C0110,Juan Mendoza,Male,38,Lucena City,Calabarzon,525,51,17,1581,59,32,TikTok Shop,Maya,Payday (15th and 30th)
+C0111,Camille Panganiban,Female,27,Calamba,Calabarzon,325,64,33,634,83,10,Lazada,Maya,Payday (15th and 30th)
+C0112,Miguel Navarro,Male,27,Legazpi City,Bicol,246,82,35,911,77,15,TikTok Shop,GCash,Town fiesta
+C0113,Paolo Manalo,Male,37,Quezon City,NCR,697,39,29,1172,35,28,Palengke,Cash,Christmas (ber months)
+C0114,Mark Ramos,Male,36,Davao City,Davao,580,55,20,1892,67,56,Lazada,Maya,Christmas (ber months)
+C0115,Paolo Santos,Male,29,Manila,NCR,1064,85,38,2782,53,17,Shopee,GCash,Payday (15th and 30th)
+C0116,Jose Abad,Male,52,Quezon City,NCR,1172,38,10,2161,16,102,SM Mall,Cash,Payday (15th and 30th)
+C0117,Althea Garcia,Female,23,San Fernando,Central Luzon,302,81,34,686,81,19,Shopee,Cash on delivery,Double-date sales
+C0118,Jose Cruz,Male,57,Zamboanga City,Zamboanga Peninsula,186,40,14,948,11,17,Puregold,Cash,Payday (15th and 30th)
+C0119,Maria Abad,Female,24,Quezon City,NCR,223,74,50,474,82,18,TikTok Shop,GCash,Payday (15th and 30th)
+C0120,Maria Navarro,Female,60,San Fernando,Central Luzon,348,18,15,679,17,59,SM Mall,Cash,Payday (15th and 30th)
+C0121,Carlo Bautista,Male,28,Manila,NCR,398,46,25,1279,64,23,Lazada,Maya,Payday (15th and 30th)
+C0122,Jasmine Garcia,Female,46,Cebu City,Central Visayas,679,52,21,1206,46,35,Sari-sari store,Cash,Back to school
+C0123,Andrea Panganiban,Female,46,Manila,NCR,1200,31,11,2685,34,104,SM Mall,Cash,Payday (15th and 30th)
+C0124,Carlo Garcia,Male,47,Cebu City,Central Visayas,1131,85,26,3961,48,11,Palengke,Cash,Christmas (ber months)
+C0125,Bea Navarro,Female,29,San Fernando,Central Luzon,1289,74,44,3438,70,20,Shopee,GCash,Christmas (ber months)
+C0126,Camille Cruz,Female,40,Iloilo City,Western Visayas,1143,87,26,3170,55,17,TikTok Shop,Cash on delivery,Christmas (ber months)
+C0127,Joshua Abad,Male,48,Zamboanga City,Zamboanga Peninsula,1189,23,10,2511,40,108,Palengke,GCash,Payday (15th and 30th)
+C0128,Jericho Cruz,Male,53,Legazpi City,Bicol,1247,29,7,3268,20,34,SM Mall,Cash,Payday (15th and 30th)
+C0129,Princess Dela Cruz,Female,24,San Fernando,Central Luzon,548,59,21,1102,37,49,Shopee,Cash on delivery,Christmas (ber months)
+C0130,Paolo Santos,Male,47,Manila,NCR,1171,18,15,3075,14,71,Palengke,Cash,Payday (15th and 30th)
+C0131,Arnel Dela Cruz,Male,43,Quezon City,NCR,1156,27,5,1605,32,75,Sari-sari store,Cash,Payday (15th and 30th)
+C0132,Mark Manalo,Male,30,Calamba,Calabarzon,416,33,19,1213,53,28,Shopee,Cash on delivery,Christmas (ber months)
+C0133,Jericho Reyes,Male,60,Daet,Bicol,889,37,5,2354,42,83,SM Mall,Cash,Christmas (ber months)
+C0134,Kristine Garcia,Female,63,Manila,NCR,583,64,17,864,52,13,Puregold,Cash,Christmas (ber months)
+C0135,Carlo Salazar,Male,24,Davao City,Davao,250,78,43,661,70,18,Shopee,Maya,Christmas (ber months)
+C0136,Divina Castillo,Female,28,Naga City,Bicol,1046,87,31,3756,48,2,Lazada,Credit card,Christmas (ber months)
+C0137,Princess Mendoza,Female,48,Manila,NCR,1030,18,6,2713,43,82,SM Mall,Cash,Town fiesta
+C0138,Rhea Flores,Female,58,Zamboanga City,Zamboanga Peninsula,270,32,16,543,19,43,Sari-sari store,Cash,Payday (15th and 30th)
+C0139,Liza Aquino,Female,27,Zamboanga City,Zamboanga Peninsula,224,69,42,422,68,7,Shopee,GCash,Town fiesta
+C0140,Bea Manalo,Female,25,Calamba,Calabarzon,357,71,31,324,65,17,Shopee,GCash,Back to school
+C0141,Nathaniel Mendoza,Male,59,Daet,Bicol,243,1,21,704,16,10,Sari-sari store,Cash,Town fiesta
+C0142,Bea Salazar,Female,56,Iloilo City,Western Visayas,346,41,19,580,6,84,SM Mall,Cash,Payday (15th and 30th)
+C0143,Dindo Flores,Male,62,Daet,Bicol,358,24,13,321,17,48,Sari-sari store,Cash,Payday (15th and 30th)
+C0144,Jasmine Salazar,Female,45,Lucena City,Calabarzon,579,48,12,1106,54,49,TikTok Shop,GCash,Payday (15th and 30th)
+C0145,Kristine Villanueva,Female,27,Baguio City,Cordillera,253,76,59,779,77,12,Lazada,GCash,Payday (15th and 30th)
+C0146,Joy Salazar,Female,28,Cagayan de Oro,Northern Mindanao,277,76,46,534,78,8,TikTok Shop,Cash on delivery,Payday (15th and 30th)
+C0147,Mark Navarro,Male,22,Naga City,Bicol,347,79,43,999,68,27,TikTok Shop,GCash,Town fiesta
+C0148,Mark Villanueva,Male,53,Cebu City,Central Visayas,998,19,11,3000,31,51,Sari-sari store,GCash,Town fiesta
+C0149,Angelica Santos,Female,33,Baguio City,Cordillera,1116,71,36,3347,65,9,TikTok Shop,Credit card,Christmas (ber months)
+C0150,Rowena Macaraeg,Female,33,Naga City,Bicol,1435,78,25,3720,64,15,TikTok Shop,Credit card,Christmas (ber months)
+C0151,Arnel Navarro,Male,31,Davao City,Davao,1224,78,31,3443,55,13,SM Mall,Cash,Christmas (ber months)
+C0152,Christian Bautista,Male,30,Davao City,Davao,177,75,32,590,84,14,Lazada,Credit card,Payday (15th and 30th)
+C0153,Princess Salazar,Female,41,Baguio City,Cordillera,329,50,23,1707,48,17,TikTok Shop,GCash,Back to school
+C0154,Jericho Mendoza,Male,54,Zamboanga City,Zamboanga Peninsula,337,17,19,792,16,39,SM Mall,Cash,Payday (15th and 30th)
+C0155,Divina Aquino,Female,26,Cebu City,Central Visayas,248,75,39,583,74,13,Lazada,Cash on delivery,Payday (15th and 30th)
+C0156,Maria Manalo,Female,52,Cagayan de Oro,Northern Mindanao,300,9,13,681,1,57,Sari-sari store,Cash,Christmas (ber months)
+C0157,Ramon Aquino,Male,47,Zamboanga City,Zamboanga Peninsula,1105,34,11,3341,20,89,SM Mall,Cash,Payday (15th and 30th)
+C0158,Paolo Mendoza,Male,24,San Fernando,Central Luzon,415,58,22,1352,45,12,Palengke,GCash,Payday (15th and 30th)
+C0159,Rodel Mendoza,Male,25,Lucena City,Calabarzon,252,70,36,804,66,19,Shopee,GCash,Christmas (ber months)
+C0160,Joy Reyes,Female,45,Legazpi City,Bicol,371,15,14,801,17,26,Sari-sari store,Cash,Christmas (ber months)
+C0161,Divina Bautista,Female,60,San Fernando,Central Luzon,1355,14,8,2161,20,116,Sari-sari store,Debit card,Payday (15th and 30th)
+C0162,Marites Garcia,Female,45,Legazpi City,Bicol,1223,17,8,3513,32,123,Palengke,Cash,Payday (15th and 30th)
+C0163,Mark Bautista,Male,31,Tacloban City,Eastern Visayas,181,67,35,443,63,2,TikTok Shop,GCash,Christmas (ber months)
+C0164,Bea Reyes,Female,39,Cagayan de Oro,Northern Mindanao,522,45,22,980,48,32,Lazada,Cash on delivery,Payday (15th and 30th)
+C0165,Carlo Aquino,Male,27,Calamba,Calabarzon,245,66,29,807,65,11,TikTok Shop,GCash,Payday (15th and 30th)
+C0166,Ramon Bautista,Male,54,San Fernando,Central Luzon,1126,24,11,2950,23,56,Puregold,Cash,Christmas (ber months)
+C0167,Liza Salazar,Female,26,Daet,Bicol,229,70,42,790,77,8,Lazada,Cash on delivery,Payday (15th and 30th)
+C0168,Nathaniel Panganiban,Male,31,Legazpi City,Bicol,1050,92,39,2617,65,14,TikTok Shop,GCash,Double-date sales
+C0169,Marites Garcia,Female,63,Quezon City,NCR,376,22,17,791,17,77,Palengke,Debit card,Town fiesta
+C0170,Angelica Castillo,Female,44,Cagayan de Oro,Northern Mindanao,1235,16,17,2935,34,81,Lazada,Cash on delivery,Town fiesta
+C0171,Rhea Dela Cruz,Female,53,Zamboanga City,Zamboanga Peninsula,325,18,12,788,8,51,SM Mall,GCash,Payday (15th and 30th)
+C0172,Joy Reyes,Female,31,Cebu City,Central Visayas,1000,78,34,3002,54,21,TikTok Shop,GCash,Double-date sales
+C0173,Liza Cruz,Female,24,San Fernando,Central Luzon,228,87,46,487,74,6,Shopee,GCash,Payday (15th and 30th)
+C0174,Renato Manalo,Male,42,San Fernando,Central Luzon,937,86,28,2636,53,19,Puregold,GCash,Christmas (ber months)
+C0175,Divina Aquino,Female,25,Daet,Bicol,274,65,52,557,68,14,SM Mall,GCash,Payday (15th and 30th)
+C0176,Divina Abad,Female,51,Quezon City,NCR,609,49,20,1393,40,29,TikTok Shop,GCash,Payday (15th and 30th)
+C0177,Liza Reyes,Female,52,Zamboanga City,Zamboanga Peninsula,195,32,16,361,5,66,Puregold,Cash,Payday (15th and 30th)
+C0178,Divina Castillo,Female,48,Manila,NCR,314,38,16,689,12,43,Sari-sari store,Cash,Payday (15th and 30th)
+C0179,Camille Manalo,Female,44,Calamba,Calabarzon,415,36,13,796,4,55,Puregold,Cash,Payday (15th and 30th)
+C0180,Dindo Manalo,Male,56,Calamba,Calabarzon,335,33,25,976,11,42,Puregold,Cash,Payday (15th and 30th)
+C0181,Juan Santos,Male,23,Iloilo City,Western Visayas,223,80,41,491,79,13,TikTok Shop,Maya,Town fiesta
+C0182,Joy Dela Cruz,Female,53,Daet,Bicol,796,19,9,2743,21,30,Palengke,Cash,Payday (15th and 30th)
+C0183,Jasmine Villanueva,Female,45,Zamboanga City,Zamboanga Peninsula,327,33,14,697,6,26,Puregold,Cash,Payday (15th and 30th)
+C0184,Rhea Salazar,Female,57,Cagayan de Oro,Northern Mindanao,310,33,11,809,5,45,SM Mall,Cash,Christmas (ber months)
+C0185,Andrea Reyes,Female,25,San Fernando,Central Luzon,176,83,31,948,91,9,Shopee,GCash,Payday (15th and 30th)
+C0186,Liza Garcia,Female,33,Baguio City,Cordillera,884,92,26,2585,60,10,Shopee,GCash,Town fiesta
+C0187,Rowena Abad,Female,26,Tacloban City,Eastern Visayas,253,82,45,836,73,14,TikTok Shop,GCash,Payday (15th and 30th)
+C0188,Ramon Aquino,Male,33,San Fernando,Central Luzon,486,45,27,977,41,51,Lazada,Cash on delivery,Christmas (ber months)
+C0189,Dindo Aquino,Male,30,Baguio City,Cordillera,1207,75,31,3485,52,7,Shopee,GCash,Payday (15th and 30th)
+C0190,Andrea Macaraeg,Female,34,Lucena City,Calabarzon,1000,89,30,3585,62,17,Palengke,Cash,Christmas (ber months)
+C0191,Althea Mendoza,Female,27,Manila,NCR,330,69,42,823,87,6,Shopee,Credit card,Double-date sales
+C0192,Camille Santos,Female,21,Tacloban City,Eastern Visayas,168,64,39,752,90,14,Lazada,Cash on delivery,Payday (15th and 30th)
+C0193,Carlo Ramos,Male,46,Daet,Bicol,733,24,10,3037,37,114,Lazada,Cash on delivery,Christmas (ber months)
+C0194,Maria Cruz,Female,35,Daet,Bicol,1134,23,8,2888,29,59,Palengke,Cash,Christmas (ber months)
+C0195,Kristine Reyes,Female,28,Iloilo City,Western Visayas,299,61,42,764,73,15,Lazada,GCash,Payday (15th and 30th)
+C0196,Angelica Castillo,Female,69,Quezon City,NCR,121,20,9,757,14,25,SM Mall,Cash,Payday (15th and 30th)
+C0197,Christian Macaraeg,Male,32,Davao City,Davao,977,62,27,3055,53,8,Shopee,GCash,Double-date sales
+C0198,Rhea Castillo,Female,33,Daet,Bicol,316,66,57,503,82,16,Shopee,Cash on delivery,Payday (15th and 30th)
+C0199,Joy Flores,Female,35,Cagayan de Oro,Northern Mindanao,1119,78,25,3136,56,22,TikTok Shop,Cash on delivery,Town fiesta
+C0200,Carlo Mendoza,Male,42,Naga City,Bicol,537,23,8,3169,21,62,SM Mall,Cash,Christmas (ber months)
+C0201,Marites Castillo,Female,28,Manila,NCR,255,75,26,513,58,23,Shopee,Cash on delivery,Double-date sales
+C0202,Miguel Salazar,Male,53,Zamboanga City,Zamboanga Peninsula,1204,9,10,3468,38,129,Sari-sari store,GCash,Payday (15th and 30th)
+C0203,Andrea Castillo,Female,39,Naga City,Bicol,956,76,17,3480,68,10,TikTok Shop,Credit card,Christmas (ber months)
+C0204,Angelica Abad,Female,32,Cebu City,Central Visayas,600,52,27,1605,47,1,Palengke,Cash,Christmas (ber months)
+C0205,Dindo Dela Cruz,Male,37,Iloilo City,Western Visayas,500,58,21,1469,53,10,Lazada,GCash,Double-date sales
+C0206,Camille Bautista,Female,55,Manila,NCR,243,10,6,455,12,34,Palengke,Cash,Payday (15th and 30th)
+C0207,Ramon Castillo,Male,33,Naga City,Bicol,455,46,19,844,38,27,Puregold,Debit card,Christmas (ber months)
+C0208,Carlo Aquino,Male,52,Baguio City,Cordillera,316,7,10,1122,15,82,Puregold,GCash,Christmas (ber months)
+C0209,Kristine Cruz,Female,49,Manila,NCR,288,19,9,652,18,53,Puregold,GCash,Christmas (ber months)
+C0210,Rhea Flores,Female,27,Cagayan de Oro,Northern Mindanao,350,88,43,708,84,5,Lazada,Cash on delivery,Payday (15th and 30th)
+C0211,Princess Abad,Female,38,Iloilo City,Western Visayas,530,46,19,1292,46,26,TikTok Shop,Cash on delivery,Christmas (ber months)
+C0212,Rhea Cruz,Female,62,Quezon City,NCR,347,29,17,561,6,21,Puregold,Cash,Town fiesta
+C0213,Divina Dela Cruz,Female,26,Daet,Bicol,327,77,48,484,87,13,TikTok Shop,Cash on delivery,Town fiesta
+C0214,Divina Salazar,Female,32,San Fernando,Central Luzon,1009,79,23,3739,57,18,TikTok Shop,GCash,Payday (15th and 30th)
+C0215,Rowena Ramos,Female,23,Lucena City,Calabarzon,278,52,19,1105,47,37,TikTok Shop,Credit card,Christmas (ber months)
+C0216,Ramon Garcia,Male,60,Iloilo City,Western Visayas,1313,32,9,3392,24,74,Puregold,Cash,Payday (15th and 30th)
+C0217,Carlo Villanueva,Male,22,Davao City,Davao,197,72,42,501,74,13,Lazada,Cash on delivery,Christmas (ber months)
+C0218,Bea Dela Cruz,Female,25,Quezon City,NCR,222,61,45,713,83,13,Shopee,Cash on delivery,Christmas (ber months)
+C0219,Ramon Navarro,Male,28,Cagayan de Oro,Northern Mindanao,909,18,11,3217,36,25,Lazada,GCash,Back to school
+C0220,Kristine Castillo,Female,38,Baguio City,Cordillera,1200,86,27,3063,59,9,Lazada,Cash on delivery,Payday (15th and 30th)
+C0221,Kristine Reyes,Female,35,Baguio City,Cordillera,880,83,30,2292,32,13,Shopee,Cash on delivery,Back to school
+C0222,Renato Abad,Male,63,Tacloban City,Eastern Visayas,248,30,17,679,14,21,Puregold,Cash,Payday (15th and 30th)
+C0223,Miguel Panganiban,Male,37,Tacloban City,Eastern Visayas,1066,28,7,3008,37,53,Puregold,Cash,Payday (15th and 30th)
+C0224,Marites Reyes,Female,33,Cagayan de Oro,Northern Mindanao,399,28,17,1205,48,48,Lazada,GCash,Payday (15th and 30th)
+C0225,Paolo Garcia,Male,28,Zamboanga City,Zamboanga Peninsula,985,66,25,2891,63,6,TikTok Shop,Credit card,Payday (15th and 30th)
+C0226,Miguel Bautista,Male,47,Legazpi City,Bicol,906,26,6,2898,31,68,Puregold,GCash,Payday (15th and 30th)
+C0227,Rodel Manalo,Male,59,Manila,NCR,241,25,17,477,17,38,Palengke,GCash,Payday (15th and 30th)
+C0228,Mark Panganiban,Male,63,Zamboanga City,Zamboanga Peninsula,338,13,11,779,0,41,SM Mall,Cash,Back to school
+C0229,Bea Santos,Female,42,Lucena City,Calabarzon,1037,11,11,1853,34,43,SM Mall,Cash,Christmas (ber months)
+C0230,Arnel Mendoza,Male,24,Daet,Bicol,223,70,42,629,63,9,Shopee,Maya,Payday (15th and 30th)
+C0231,Bea Bautista,Female,23,San Fernando,Central Luzon,282,82,30,660,76,8,Shopee,GCash,Christmas (ber months)
+C0232,Joy Aquino,Female,35,Tacloban City,Eastern Visayas,569,40,16,2067,41,35,Puregold,Cash,Payday (15th and 30th)
+C0233,Jericho Panganiban,Male,38,Tacloban City,Eastern Visayas,594,60,25,960,42,42,Sari-sari store,Cash,Payday (15th and 30th)
+C0234,Dindo Reyes,Male,40,Davao City,Davao,1113,29,10,3478,46,68,Lazada,GCash,Double-date sales
+C0235,Andrea Bautista,Female,40,Cebu City,Central Visayas,730,53,22,1619,64,52,TikTok Shop,GCash,Payday (15th and 30th)
+C0236,Kristine Aquino,Female,36,Legazpi City,Bicol,837,79,23,2254,60,18,Lazada,Credit card,Town fiesta
+C0237,Dindo Dela Cruz,Male,32,Davao City,Davao,1328,89,41,2404,48,22,Lazada,Cash on delivery,Christmas (ber months)
+C0238,Rhea Salazar,Female,36,Manila,NCR,1322,59,24,3971,72,31,Puregold,Cash,Back to school
+C0239,Joy Ramos,Female,51,Davao City,Davao,304,31,15,698,18,34,Sari-sari store,Cash,Payday (15th and 30th)
+C0240,Bea Cruz,Female,31,Davao City,Davao,1287,78,39,2449,46,2,Shopee,Cash on delivery,Payday (15th and 30th)
+C0241,Princess Villanueva,Female,60,Zamboanga City,Zamboanga Peninsula,174,21,15,303,20,58,Sari-sari store,GCash,Christmas (ber months)
+C0242,Rhea Macaraeg,Female,65,Daet,Bicol,246,18,8,822,6,24,Puregold,GCash,Payday (15th and 30th)
+C0243,Andrea Salazar,Female,44,Davao City,Davao,419,48,24,1068,47,8,Lazada,GCash,Christmas (ber months)
+C0244,Divina Cruz,Female,51,Cebu City,Central Visayas,282,13,11,864,10,23,Palengke,GCash,Payday (15th and 30th)
+C0245,Camille Abad,Female,55,Baguio City,Cordillera,989,24,11,3474,42,38,Lazada,GCash,Christmas (ber months)
+C0246,Christian Mendoza,Male,51,Tacloban City,Eastern Visayas,318,50,17,1438,55,16,Shopee,GCash,Christmas (ber months)
+C0247,Princess Abad,Female,66,Zamboanga City,Zamboanga Peninsula,268,27,18,1033,17,57,Puregold,Cash,Payday (15th and 30th)
+C0248,Jasmine Santos,Female,49,Baguio City,Cordillera,1154,10,6,3161,28,89,SM Mall,Cash,Christmas (ber months)
+C0249,Jericho Manalo,Male,38,Naga City,Bicol,542,49,24,1153,63,24,TikTok Shop,Cash on delivery,Double-date sales
+C0250,Arnel Cruz,Male,24,Iloilo City,Western Visayas,275,82,34,776,81,13,Lazada,GCash,Payday (15th and 30th)
+C0251,Jericho Aquino,Male,21,Calamba,Calabarzon,272,87,33,725,64,5,Sari-sari store,Debit card,Back to school
+C0252,Marites Flores,Female,43,Calamba,Calabarzon,545,59,17,1266,40,57,Palengke,Cash,Christmas (ber months)
+C0253,Jasmine Dela Cruz,Female,32,Legazpi City,Bicol,661,40,25,1676,53,36,Sari-sari store,GCash,Payday (15th and 30th)
+C0254,Jericho Cruz,Male,33,Legazpi City,Bicol,1168,89,35,3233,54,1,Puregold,Cash,Back to school
+C0255,Jericho Cruz,Male,21,Cagayan de Oro,Northern Mindanao,209,70,33,419,79,6,Lazada,GCash,Christmas (ber months)
+C0256,Mark Mendoza,Male,47,Quezon City,NCR,987,89,23,2670,40,9,Shopee,GCash,Christmas (ber months)
+C0257,Althea Santos,Female,63,Naga City,Bicol,248,31,17,450,19,34,Sari-sari store,Cash,Christmas (ber months)
+C0258,Renato Bautista,Male,25,Legazpi City,Bicol,320,60,28,500,79,14,Shopee,GCash,Double-date sales
+C0259,Dindo Cruz,Male,52,Quezon City,NCR,1229,32,8,2845,27,117,Sari-sari store,Cash,Payday (15th and 30th)
+C0260,Rodel Aquino,Male,21,Quezon City,NCR,299,87,52,763,65,5,Shopee,GCash,Payday (15th and 30th)
+C0261,Jasmine Villanueva,Female,45,Lucena City,Calabarzon,386,45,16,1017,30,26,Puregold,Cash,Payday (15th and 30th)
+C0262,Camille Castillo,Female,22,Zamboanga City,Zamboanga Peninsula,347,83,33,731,65,13,Lazada,Maya,Payday (15th and 30th)
+C0263,Carlo Mendoza,Male,37,Davao City,Davao,1379,83,27,3627,74,6,Lazada,GCash,Double-date sales
+C0264,Liza Santos,Female,49,San Fernando,Central Luzon,422,3,12,418,16,61,Puregold,GCash,Christmas (ber months)
+C0265,Jasmine Mendoza,Female,35,Zamboanga City,Zamboanga Peninsula,1562,26,8,3255,26,85,Shopee,GCash,Christmas (ber months)
+C0266,Divina Salazar,Female,58,Quezon City,NCR,241,14,22,811,6,41,Palengke,Debit card,Payday (15th and 30th)
+C0267,Andrea Garcia,Female,22,Legazpi City,Bicol,214,64,45,503,80,4,Shopee,Cash on delivery,Christmas (ber months)
+C0268,Christian Ramos,Male,23,Lucena City,Calabarzon,241,83,38,625,80,16,Lazada,GCash,Payday (15th and 30th)
+C0269,Ramon Salazar,Male,19,Naga City,Bicol,302,64,40,584,75,12,Lazada,Cash on delivery,Christmas (ber months)
+C0270,Divina Ramos,Female,36,Zamboanga City,Zamboanga Peninsula,1089,85,35,1990,75,2,Lazada,Maya,Christmas (ber months)
+C0271,Jasmine Manalo,Female,68,Calamba,Calabarzon,349,38,12,789,22,37,Sari-sari store,Cash,Payday (15th and 30th)
+C0272,Rhea Panganiban,Female,24,Manila,NCR,237,63,33,687,76,1,Shopee,Cash on delivery,Payday (15th and 30th)
+C0273,Liza Mendoza,Female,65,Calamba,Calabarzon,256,14,3,1056,8,53,SM Mall,GCash,Christmas (ber months)
+C0274,Maria Salazar,Female,40,Zamboanga City,Zamboanga Peninsula,852,16,12,2468,36,44,SM Mall,Cash,Town fiesta
+C0275,Joy Garcia,Female,29,Legazpi City,Bicol,264,81,33,689,77,10,Lazada,Cash on delivery,Payday (15th and 30th)
+C0276,Camille Cruz,Female,35,Baguio City,Cordillera,1206,78,28,4122,64,21,Puregold,Cash,Back to school
+C0277,Althea Ramos,Female,43,Zamboanga City,Zamboanga Peninsula,363,32,10,684,19,25,Palengke,Cash,Payday (15th and 30th)
+C0278,Joshua Castillo,Male,20,Baguio City,Cordillera,540,51,22,1020,42,31,Shopee,Maya,Payday (15th and 30th)
+C0279,Andrea Panganiban,Female,42,Cagayan de Oro,Northern Mindanao,1058,71,41,2749,54,13,TikTok Shop,GCash,Payday (15th and 30th)
+C0280,Bea Cruz,Female,37,Cagayan de Oro,Northern Mindanao,1172,74,37,2907,60,1,Puregold,Cash,Christmas (ber months)
+C0281,Camille Navarro,Female,52,Tacloban City,Eastern Visayas,1180,26,5,2746,24,86,Palengke,Cash,Christmas (ber months)
+C0282,Renato Aquino,Male,43,Tacloban City,Eastern Visayas,1073,26,13,2909,25,84,Palengke,Cash,Town fiesta
+C0283,Divina Cruz,Female,37,San Fernando,Central Luzon,1212,74,25,3316,57,9,Shopee,Cash on delivery,Double-date sales
+C0284,Liza Macaraeg,Female,36,San Fernando,Central Luzon,695,57,19,908,44,57,Shopee,Cash on delivery,Payday (15th and 30th)
+C0285,Kristine Navarro,Female,34,Davao City,Davao,469,43,26,1402,17,49,Sari-sari store,Cash,Payday (15th and 30th)
+C0286,Jasmine Cruz,Female,62,Manila,NCR,326,12,16,501,24,31,SM Mall,Cash,Payday (15th and 30th)
+C0287,Mark Panganiban,Male,42,Zamboanga City,Zamboanga Peninsula,243,61,30,1344,53,30,TikTok Shop,Credit card,Christmas (ber months)
+C0288,Dindo Reyes,Male,57,Cagayan de Oro,Northern Mindanao,1344,10,8,2867,45,35,Shopee,GCash,Payday (15th and 30th)
+C0289,Bea Reyes,Female,52,Quezon City,NCR,1297,29,10,3309,40,95,Lazada,GCash,Double-date sales
+C0290,Renato Mendoza,Male,28,Manila,NCR,1057,83,32,3032,65,27,Palengke,GCash,Christmas (ber months)
+C0291,Juan Panganiban,Male,29,Iloilo City,Western Visayas,872,90,38,3426,60,16,Shopee,GCash,Town fiesta
+C0292,Princess Santos,Female,51,Cagayan de Oro,Northern Mindanao,1053,30,9,2574,26,49,Palengke,GCash,Payday (15th and 30th)
+C0293,Liza Panganiban,Female,62,Naga City,Bicol,262,46,10,833,10,34,Sari-sari store,GCash,Town fiesta
+C0294,Paolo Flores,Male,55,Naga City,Bicol,215,30,22,1051,1,39,Palengke,Cash,Payday (15th and 30th)
+C0295,Princess Reyes,Female,65,Calamba,Calabarzon,287,22,14,1111,15,52,Sari-sari store,Cash,Christmas (ber months)
+C0296,Jericho Castillo,Male,30,Manila,NCR,942,88,27,3214,64,11,Sari-sari store,Cash,Town fiesta
+C0297,Princess Aquino,Female,35,Legazpi City,Bicol,990,85,25,2903,58,18,TikTok Shop,GCash,Payday (15th and 30th)
+C0298,Divina Castillo,Female,40,Baguio City,Cordillera,543,43,15,1644,32,45,Palengke,GCash,Christmas (ber months)
+C0299,Ramon Salazar,Male,27,San Fernando,Central Luzon,287,76,40,486,68,9,Lazada,Maya,Double-date sales
+C0300,Divina Navarro,Female,32,Zamboanga City,Zamboanga Peninsula,713,45,25,1439,36,34,Shopee,GCash,Payday (15th and 30th)
+C0301,Marites Macaraeg,Female,36,Tacloban City,Eastern Visayas,888,68,27,3536,60,23,Shopee,Cash on delivery,Christmas (ber months)
+C0302,Marites Cruz,Female,49,Calamba,Calabarzon,158,35,22,746,10,28,Palengke,Cash,Payday (15th and 30th)
+C0303,Princess Abad,Female,57,Tacloban City,Eastern Visayas,220,14,11,707,20,57,Sari-sari store,Cash,Payday (15th and 30th)
+C0304,Paolo Ramos,Male,72,Davao City,Davao,289,46,21,752,21,68,Puregold,Cash,Christmas (ber months)
+C0305,Marites Abad,Female,43,Iloilo City,Western Visayas,941,25,5,3334,51,59,Shopee,Maya,Christmas (ber months)
+C0306,Bea Panganiban,Female,39,Iloilo City,Western Visayas,919,70,30,3241,55,23,Shopee,Cash on delivery,Christmas (ber months)
+C0307,Jose Macaraeg,Male,21,Lucena City,Calabarzon,337,82,44,685,68,6,Lazada,GCash,Double-date sales
+C0308,Joy Garcia,Female,38,Iloilo City,Western Visayas,887,82,32,2920,75,11,TikTok Shop,GCash,Town fiesta
+C0309,Christian Aquino,Male,55,Legazpi City,Bicol,340,29,8,557,8,30,Puregold,Debit card,Payday (15th and 30th)
+C0310,Rowena Panganiban,Female,24,Cebu City,Central Visayas,1215,73,35,3694,56,12,Palengke,Cash,Christmas (ber months)
+C0311,Jericho Macaraeg,Male,21,Cagayan de Oro,Northern Mindanao,203,75,38,645,87,10,TikTok Shop,Cash on delivery,Town fiesta
+C0312,Miguel Villanueva,Male,24,Zamboanga City,Zamboanga Peninsula,203,75,33,235,66,9,TikTok Shop,GCash,Double-date sales
+C0313,Camille Panganiban,Female,57,Lucena City,Calabarzon,399,20,17,774,10,58,SM Mall,Cash,Town fiesta
+C0314,Rodel Ramos,Male,30,Lucena City,Calabarzon,1119,85,38,3411,67,27,Shopee,GCash,Christmas (ber months)
+C0315,Andrea Villanueva,Female,27,Cebu City,Central Visayas,285,80,30,722,74,11,TikTok Shop,Cash on delivery,Payday (15th and 30th)
+C0316,Jasmine Salazar,Female,25,Quezon City,NCR,238,86,39,707,68,11,Palengke,Cash,Payday (15th and 30th)
+C0317,Angelica Aquino,Female,38,Iloilo City,Western Visayas,931,75,28,2628,74,22,Lazada,GCash,Payday (15th and 30th)
+C0318,Camille Aquino,Female,53,Calamba,Calabarzon,217,28,13,1006,16,73,Sari-sari store,Cash,Christmas (ber months)
+C0319,Christian Villanueva,Male,69,Legazpi City,Bicol,272,25,10,671,16,15,Sari-sari store,Cash,Payday (15th and 30th)
+C0320,Angelica Ramos,Female,20,Daet,Bicol,266,58,25,755,76,8,TikTok Shop,GCash,Payday (15th and 30th)
+C0321,Andrea Cruz,Female,26,Baguio City,Cordillera,1208,69,23,3528,68,7,TikTok Shop,Maya,Back to school
+C0322,Kristine Reyes,Female,21,Calamba,Calabarzon,197,56,38,802,72,20,Shopee,Credit card,Payday (15th and 30th)
+C0323,Renato Salazar,Male,32,Lucena City,Calabarzon,914,22,7,3435,40,52,Palengke,Cash,Payday (15th and 30th)
+C0324,Maria Castillo,Female,23,Cagayan de Oro,Northern Mindanao,301,78,17,438,69,8,Shopee,GCash,Christmas (ber months)
+C0325,Joy Navarro,Female,32,Davao City,Davao,479,43,25,1134,49,53,Puregold,Cash,Payday (15th and 30th)
+C0326,Paolo Abad,Male,48,Davao City,Davao,399,51,32,1316,55,26,SM Mall,Cash,Christmas (ber months)
+C0327,Jericho Garcia,Male,47,San Fernando,Central Luzon,539,67,27,1167,45,43,Palengke,GCash,Payday (15th and 30th)
+C0328,Joy Garcia,Female,38,Naga City,Bicol,565,35,15,1465,66,26,Puregold,Cash,Christmas (ber months)
+C0329,Joy Mendoza,Female,26,Tacloban City,Eastern Visayas,277,83,42,783,70,11,TikTok Shop,Credit card,Double-date sales
+C0330,Ramon Mendoza,Male,60,Cebu City,Central Visayas,359,26,17,606,9,6,Palengke,Cash,Payday (15th and 30th)
+C0331,Jericho Salazar,Male,32,Cagayan de Oro,Northern Mindanao,560,63,17,1830,47,26,TikTok Shop,Credit card,Payday (15th and 30th)
+C0332,Miguel Villanueva,Male,25,Baguio City,Cordillera,698,49,22,1257,43,27,Shopee,Cash on delivery,Payday (15th and 30th)
+C0333,Joy Mendoza,Female,30,Legazpi City,Bicol,1213,91,34,3549,57,18,TikTok Shop,GCash,Town fiesta
+C0334,Rowena Flores,Female,23,San Fernando,Central Luzon,277,86,34,492,66,6,Lazada,Cash on delivery,Christmas (ber months)
+C0335,Carlo Bautista,Male,34,Manila,NCR,266,78,32,513,90,25,TikTok Shop,Cash on delivery,Town fiesta
+C0336,Christian Reyes,Male,39,Cebu City,Central Visayas,1025,88,32,2528,64,15,TikTok Shop,Maya,Payday (15th and 30th)
+C0337,Althea Navarro,Female,42,Quezon City,NCR,554,61,13,1459,61,19,Palengke,Cash,Town fiesta
+C0338,Mark Salazar,Male,30,Lucena City,Calabarzon,536,48,28,1507,47,26,Lazada,GCash,Back to school
+C0339,Rowena Mendoza,Female,30,Naga City,Bicol,407,45,19,1412,46,50,TikTok Shop,GCash,Payday (15th and 30th)
+C0340,Joy Flores,Female,62,Zamboanga City,Zamboanga Peninsula,1076,36,7,2869,37,84,SM Mall,GCash,Payday (15th and 30th)
+C0341,Rodel Santos,Male,51,Tacloban City,Eastern Visayas,922,26,12,1866,25,71,Sari-sari store,GCash,Payday (15th and 30th)
+C0342,Andrea Ramos,Female,40,Manila,NCR,492,50,24,1776,58,55,Palengke,Cash,Payday (15th and 30th)
+C0343,Nathaniel Castillo,Male,39,Calamba,Calabarzon,524,59,13,858,53,55,Lazada,GCash,Double-date sales
+C0344,Althea Garcia,Female,59,Cebu City,Central Visayas,968,29,7,3384,28,63,Palengke,Cash,Payday (15th and 30th)
+C0345,Marites Villanueva,Female,26,Manila,NCR,231,74,38,397,82,4,Lazada,Credit card,Christmas (ber months)
+C0346,Divina Castillo,Female,31,Cebu City,Central Visayas,571,48,21,1386,42,50,Shopee,GCash,Payday (15th and 30th)
+C0347,Carlo Castillo,Male,45,Naga City,Bicol,829,24,7,2338,47,65,Sari-sari store,Debit card,Christmas (ber months)
+C0348,Carlo Cruz,Male,18,Legazpi City,Bicol,234,69,42,577,82,11,TikTok Shop,Cash on delivery,Christmas (ber months)
+C0349,Christian Navarro,Male,44,Tacloban City,Eastern Visayas,925,22,12,3317,26,57,Palengke,Debit card,Payday (15th and 30th)
+C0350,Mark Reyes,Male,59,Daet,Bicol,330,29,17,844,3,56,Palengke,Cash,Christmas (ber months)
+C0351,Arnel Macaraeg,Male,28,Iloilo City,Western Visayas,1021,76,36,2459,55,21,Lazada,Cash on delivery,Christmas (ber months)
+C0352,Rowena Bautista,Female,60,Manila,NCR,380,34,12,690,22,17,SM Mall,Debit card,Payday (15th and 30th)
+C0353,Bea Garcia,Female,46,Daet,Bicol,1041,14,9,3075,26,75,Sari-sari store,Cash,Payday (15th and 30th)
+C0354,Andrea Bautista,Female,66,Tacloban City,Eastern Visayas,408,32,12,846,6,45,Puregold,Cash,Payday (15th and 30th)
+C0355,Kristine Macaraeg,Female,50,Iloilo City,Western Visayas,579,38,21,1160,54,33,TikTok Shop,GCash,Payday (15th and 30th)
+C0356,Rhea Mendoza,Female,28,Davao City,Davao,231,68,29,603,85,2,TikTok Shop,Cash on delivery,Back to school
+C0357,Camille Castillo,Female,37,Cagayan de Oro,Northern Mindanao,1108,98,28,3258,59,27,Shopee,GCash,Double-date sales
+C0358,Juan Macaraeg,Male,43,Iloilo City,Western Visayas,529,45,23,1761,55,25,TikTok Shop,Credit card,Back to school
+C0359,Joy Macaraeg,Female,33,Davao City,Davao,683,34,21,1162,48,44,Sari-sari store,Cash,Payday (15th and 30th)
+C0360,Andrea Santos,Female,40,Naga City,Bicol,1197,77,24,3505,53,5,Palengke,GCash,Payday (15th and 30th)
+C0361,Divina Dela Cruz,Female,46,Cagayan de Oro,Northern Mindanao,308,36,17,837,13,52,Puregold,GCash,Payday (15th and 30th)
+C0362,Nathaniel Castillo,Male,35,Cagayan de Oro,Northern Mindanao,1212,90,29,2760,86,11,Shopee,Cash on delivery,Payday (15th and 30th)
+C0363,Rowena Navarro,Female,19,Iloilo City,Western Visayas,206,62,43,380,97,13,Lazada,Cash on delivery,Payday (15th and 30th)
+C0364,Joshua Villanueva,Male,43,Davao City,Davao,879,83,20,1914,59,18,Lazada,GCash,Payday (15th and 30th)
+C0365,Arnel Mendoza,Male,26,Tacloban City,Eastern Visayas,953,86,28,3442,61,15,Sari-sari store,GCash,Back to school
+C0366,Dindo Santos,Male,38,Cagayan de Oro,Northern Mindanao,527,43,19,1445,35,34,Sari-sari store,Cash,Back to school
+C0367,Paolo Santos,Male,23,Cagayan de Oro,Northern Mindanao,233,66,33,334,92,20,Shopee,GCash,Double-date sales
+C0368,Miguel Dela Cruz,Male,35,Baguio City,Cordillera,1278,93,31,3497,77,24,TikTok Shop,Credit card,Payday (15th and 30th)
+C0369,Kristine Reyes,Female,56,Davao City,Davao,1123,23,8,2486,37,118,SM Mall,Debit card,Payday (15th and 30th)
+C0370,Andrea Bautista,Female,48,Cagayan de Oro,Northern Mindanao,1252,30,11,2982,32,72,TikTok Shop,Credit card,Double-date sales
+C0371,Renato Mendoza,Male,34,Lucena City,Calabarzon,541,43,24,885,43,54,Puregold,Cash,Payday (15th and 30th)
+C0372,Arnel Reyes,Male,51,Daet,Bicol,1273,44,7,2638,14,88,Puregold,Cash,Payday (15th and 30th)
+C0373,Jericho Santos,Male,37,Legazpi City,Bicol,1203,75,22,3318,56,5,Palengke,GCash,Payday (15th and 30th)
+C0374,Jasmine Panganiban,Female,37,Daet,Bicol,828,83,30,2918,57,20,Lazada,Maya,Christmas (ber months)
+C0375,Althea Ramos,Female,37,Manila,NCR,616,44,19,839,14,21,Puregold,Cash,Payday (15th and 30th)
+C0376,Nathaniel Bautista,Male,72,Daet,Bicol,334,35,17,598,13,52,Sari-sari store,GCash,Payday (15th and 30th)
+C0377,Arnel Navarro,Male,22,Calamba,Calabarzon,346,83,41,848,78,20,TikTok Shop,GCash,Christmas (ber months)
+C0378,Princess Santos,Female,18,Calamba,Calabarzon,221,75,45,763,77,1,Shopee,Cash on delivery,Christmas (ber months)
+C0379,Arnel Garcia,Male,51,Iloilo City,Western Visayas,1191,23,10,2559,25,46,Sari-sari store,GCash,Payday (15th and 30th)
+C0380,Liza Macaraeg,Female,20,Calamba,Calabarzon,303,100,48,767,67,14,Lazada,Cash on delivery,Payday (15th and 30th)
+C0381,Marites Panganiban,Female,24,Zamboanga City,Zamboanga Peninsula,714,68,31,3179,61,27,TikTok Shop,Cash on delivery,Town fiesta
+C0382,Kristine Flores,Female,20,Legazpi City,Bicol,289,70,38,541,74,17,Shopee,Cash on delivery,Payday (15th and 30th)
+C0383,Princess Reyes,Female,25,Zamboanga City,Zamboanga Peninsula,224,72,42,748,87,1,Lazada,Cash on delivery,Christmas (ber months)
+C0384,Nathaniel Mendoza,Male,42,San Fernando,Central Luzon,411,55,23,1296,67,47,Shopee,Maya,Double-date sales
+C0385,Camille Santos,Female,23,Calamba,Calabarzon,382,71,31,204,81,19,TikTok Shop,GCash,Double-date sales
+C0386,Divina Bautista,Female,22,Daet,Bicol,263,72,40,552,74,18,Shopee,Credit card,Double-date sales
+C0387,Dindo Santos,Male,53,Lucena City,Calabarzon,822,15,5,2629,36,53,TikTok Shop,Cash on delivery,Payday (15th and 30th)
+C0388,Angelica Cruz,Female,39,San Fernando,Central Luzon,558,49,16,1234,52,17,Shopee,Credit card,Payday (15th and 30th)
+C0389,Miguel Flores,Male,68,Naga City,Bicol,181,32,16,449,18,41,Palengke,Cash,Payday (15th and 30th)
+C0390,Jasmine Reyes,Female,66,Legazpi City,Bicol,271,22,10,736,14,53,Palengke,Cash,Payday (15th and 30th)
+C0391,Christian Cruz,Male,48,Naga City,Bicol,894,21,4,2647,29,84,Palengke,Cash,Payday (15th and 30th)
+C0392,Bea Panganiban,Female,66,Iloilo City,Western Visayas,1063,25,11,2241,25,86,Sari-sari store,GCash,Payday (15th and 30th)
+C0393,Ramon Villanueva,Male,21,Naga City,Bicol,344,77,42,542,87,7,Lazada,Cash on delivery,Payday (15th and 30th)
+C0394,Jericho Mendoza,Male,47,Daet,Bicol,527,59,33,1403,80,30,Shopee,GCash,Payday (15th and 30th)
+C0395,Kristine Reyes,Female,33,Manila,NCR,436,40,18,1349,54,59,Shopee,Maya,Double-date sales
+C0396,Rodel Abad,Male,24,Lucena City,Calabarzon,633,40,18,1393,30,34,SM Mall,Cash,Payday (15th and 30th)
+C0397,Jericho Navarro,Male,51,San Fernando,Central Luzon,264,31,12,863,7,57,Puregold,Cash,Back to school
+C0398,Angelica Dela Cruz,Female,62,Zamboanga City,Zamboanga Peninsula,268,41,16,626,6,81,Sari-sari store,Cash,Christmas (ber months)
+C0399,Miguel Flores,Male,52,Davao City,Davao,1004,31,11,2519,40,104,Puregold,Cash,Payday (15th and 30th)
+C0400,Maria Reyes,Female,45,San Fernando,Central Luzon,342,47,18,1082,31,22,Sari-sari store,Cash,Payday (15th and 30th)
+C0401,Althea Garcia,Female,49,Cebu City,Central Visayas,1209,38,12,2552,15,15,Sari-sari store,GCash,Payday (15th and 30th)
+C0402,Jasmine Castillo,Female,23,Davao City,Davao,587,49,16,1259,75,26,TikTok Shop,GCash,Double-date sales
+C0403,Miguel Macaraeg,Male,36,Manila,NCR,653,54,24,1416,45,37,Puregold,GCash,Payday (15th and 30th)
+C0404,Carlo Abad,Male,51,Cebu City,Central Visayas,354,12,8,677,13,40,Sari-sari store,Cash,Payday (15th and 30th)
+C0405,Nathaniel Flores,Male,52,Calamba,Calabarzon,931,20,8,2787,37,73,Palengke,Cash,Christmas (ber months)
+C0406,Rodel Dela Cruz,Male,42,Cebu City,Central Visayas,983,76,38,2984,42,12,Lazada,Credit card,Town fiesta
+C0407,Christian Santos,Male,21,Calamba,Calabarzon,275,52,30,545,70,13,Lazada,GCash,Christmas (ber months)
+C0408,Angelica Panganiban,Female,45,Legazpi City,Bicol,926,29,8,2557,23,63,Sari-sari store,Debit card,Christmas (ber months)
+C0409,Joshua Reyes,Male,48,Tacloban City,Eastern Visayas,489,56,25,1138,53,52,SM Mall,Debit card,Christmas (ber months)
+C0410,Mark Cruz,Male,46,San Fernando,Central Luzon,595,49,17,1438,45,38,Sari-sari store,Debit card,Payday (15th and 30th)
+C0411,Paolo Navarro,Male,23,Quezon City,NCR,1096,90,40,3617,61,3,Shopee,GCash,Payday (15th and 30th)
+C0412,Renato Abad,Male,44,Daet,Bicol,1070,21,15,2163,24,20,SM Mall,Cash,Payday (15th and 30th)
+C0413,Dindo Abad,Male,51,Calamba,Calabarzon,263,35,12,700,13,29,SM Mall,GCash,Christmas (ber months)
+C0414,Christian Aquino,Male,30,Davao City,Davao,618,65,24,1301,40,23,SM Mall,GCash,Payday (15th and 30th)
+C0415,Rodel Bautista,Male,25,Baguio City,Cordillera,252,71,38,771,82,9,TikTok Shop,GCash,Payday (15th and 30th)
+C0416,Miguel Santos,Male,25,Zamboanga City,Zamboanga Peninsula,166,67,50,797,65,9,TikTok Shop,GCash,Christmas (ber months)
+C0417,Christian Manalo,Male,28,Cagayan de Oro,Northern Mindanao,300,78,34,611,76,12,Shopee,Cash on delivery,Christmas (ber months)
+C0418,Rowena Macaraeg,Female,51,Davao City,Davao,329,32,16,938,12,60,SM Mall,Cash,Payday (15th and 30th)
+C0419,Renato Garcia,Male,40,Daet,Bicol,561,43,22,1590,34,30,Lazada,GCash,Back to school
+C0420,Nathaniel Manalo,Male,28,Daet,Bicol,295,92,24,697,72,21,Lazada,GCash,Back to school
+C0421,Althea Ramos,Female,32,San Fernando,Central Luzon,1034,88,30,3363,59,15,TikTok Shop,Credit card,Payday (15th and 30th)
+C0422,Princess Mendoza,Female,43,Quezon City,NCR,1279,44,9,3378,17,123,Palengke,Cash,Christmas (ber months)
+C0423,Liza Dela Cruz,Female,31,Davao City,Davao,1166,71,34,3478,61,17,TikTok Shop,Credit card,Payday (15th and 30th)
+C0424,Liza Santos,Female,33,Lucena City,Calabarzon,517,38,21,1303,43,28,Palengke,GCash,Payday (15th and 30th)
+C0425,Bea Ramos,Female,19,Legazpi City,Bicol,229,82,41,614,74,11,Shopee,GCash,Payday (15th and 30th)
+C0426,Renato Bautista,Male,40,Naga City,Bicol,670,38,21,1452,43,31,TikTok Shop,Cash on delivery,Payday (15th and 30th)
+C0427,Jasmine Navarro,Female,61,Lucena City,Calabarzon,355,27,12,726,14,50,Palengke,GCash,Payday (15th and 30th)
+C0428,Bea Dela Cruz,Female,23,Cebu City,Central Visayas,260,76,30,783,95,17,Lazada,Cash on delivery,Payday (15th and 30th)
+C0429,Marites Manalo,Female,24,Naga City,Bicol,225,75,28,499,83,16,Shopee,Cash on delivery,Christmas (ber months)
+C0430,Princess Panganiban,Female,64,Tacloban City,Eastern Visayas,334,40,14,365,11,76,Palengke,Cash,Payday (15th and 30th)
+C0431,Althea Mendoza,Female,24,Lucena City,Calabarzon,208,61,45,474,68,14,Lazada,GCash,Double-date sales
+C0432,Andrea Mendoza,Female,65,Lucena City,Calabarzon,398,29,16,906,10,65,Palengke,Debit card,Payday (15th and 30th)
+C0433,Princess Panganiban,Female,36,Cebu City,Central Visayas,1337,7,11,3069,24,60,SM Mall,Cash,Payday (15th and 30th)
+C0434,Camille Dela Cruz,Female,51,Davao City,Davao,249,29,12,504,9,31,Puregold,Cash,Town fiesta
+C0435,Angelica Reyes,Female,27,Manila,NCR,319,62,25,642,58,10,Shopee,Credit card,Back to school
+C0436,Mark Santos,Male,24,Tacloban City,Eastern Visayas,120,80,40,780,71,14,Lazada,Credit card,Payday (15th and 30th)
+C0437,Paolo Macaraeg,Male,60,Lucena City,Calabarzon,413,15,20,655,23,79,Sari-sari store,GCash,Christmas (ber months)
+C0438,Bea Castillo,Female,26,Naga City,Bicol,459,50,26,1328,42,21,Lazada,Credit card,Christmas (ber months)
+C0439,Miguel Santos,Male,34,Davao City,Davao,862,79,29,3442,62,23,Shopee,Maya,Payday (15th and 30th)
+C0440,Rodel Dela Cruz,Male,35,Tacloban City,Eastern Visayas,1199,89,24,3347,70,25,TikTok Shop,Cash on delivery,Payday (15th and 30th)
+C0441,Jose Dela Cruz,Male,27,Tacloban City,Eastern Visayas,254,66,55,495,88,14,Lazada,GCash,Payday (15th and 30th)
+C0442,Rodel Ramos,Male,39,Cagayan de Oro,Northern Mindanao,1092,92,27,3718,54,21,Sari-sari store,Cash,Christmas (ber months)
+C0443,Nathaniel Macaraeg,Male,40,Baguio City,Cordillera,1055,79,39,2230,69,22,TikTok Shop,Cash on delivery,Payday (15th and 30th)
+C0444,Liza Macaraeg,Female,37,Legazpi City,Bicol,537,48,14,1405,54,59,TikTok Shop,Cash on delivery,Christmas (ber months)
+C0445,Jasmine Cruz,Female,22,San Fernando,Central Luzon,273,78,37,645,76,14,TikTok Shop,Credit card,Back to school
+C0446,Marites Cruz,Female,40,San Fernando,Central Luzon,991,87,26,2773,73,20,Lazada,GCash,Payday (15th and 30th)
+C0447,Joshua Ramos,Male,63,Quezon City,NCR,377,25,12,694,9,48,Puregold,Cash,Payday (15th and 30th)
+C0448,Bea Manalo,Female,22,Cebu City,Central Visayas,167,64,27,551,70,9,TikTok Shop,Cash on delivery,Back to school
+C0449,Princess Flores,Female,23,Calamba,Calabarzon,338,70,41,759,80,17,Shopee,Cash on delivery,Christmas (ber months)
+C0450,Althea Salazar,Female,28,Cebu City,Central Visayas,202,76,42,537,73,21,Lazada,GCash,Christmas (ber months)
+C0451,Princess Castillo,Female,54,Tacloban City,Eastern Visayas,312,28,13,914,3,58,Palengke,Cash,Payday (15th and 30th)
+C0452,Jose Bautista,Male,55,Naga City,Bicol,574,50,23,1140,36,26,TikTok Shop,GCash,Christmas (ber months)
+C0453,Camille Abad,Female,60,Manila,NCR,364,27,10,499,4,47,SM Mall,Cash,Christmas (ber months)
+C0454,Ramon Santos,Male,26,Cebu City,Central Visayas,258,76,30,612,74,7,TikTok Shop,Credit card,Christmas (ber months)
+C0455,Camille Navarro,Female,48,Daet,Bicol,840,30,8,2736,36,65,TikTok Shop,GCash,Christmas (ber months)
+C0456,Althea Bautista,Female,36,Cebu City,Central Visayas,1206,75,35,3626,62,20,Shopee,Cash on delivery,Payday (15th and 30th)
+C0457,Joshua Aquino,Male,57,Cagayan de Oro,Northern Mindanao,319,34,11,699,7,45,Puregold,Debit card,Payday (15th and 30th)
+C0458,Jericho Macaraeg,Male,29,Davao City,Davao,1188,84,20,3753,68,26,Palengke,Cash,Town fiesta
+C0459,Paolo Dela Cruz,Male,64,Iloilo City,Western Visayas,366,24,12,669,7,31,Puregold,GCash,Back to school
+C0460,Jasmine Reyes,Female,22,Davao City,Davao,260,71,21,706,75,18,Lazada,GCash,Payday (15th and 30th)
+C0461,Paolo Ramos,Male,41,Quezon City,NCR,530,41,28,1760,32,43,Puregold,Cash,Payday (15th and 30th)
+C0462,Kristine Flores,Female,54,Lucena City,Calabarzon,1100,22,9,2573,31,82,SM Mall,Cash,Payday (15th and 30th)
+C0463,Rowena Reyes,Female,66,Naga City,Bicol,163,38,14,458,14,14,Sari-sari store,Cash,Payday (15th and 30th)
+C0464,Rhea Garcia,Female,44,Iloilo City,Western Visayas,547,52,13,741,60,39,TikTok Shop,Cash on delivery,Payday (15th and 30th)
+C0465,Miguel Santos,Male,52,Lucena City,Calabarzon,978,22,7,3581,23,26,SM Mall,GCash,Payday (15th and 30th)
+C0466,Andrea Dela Cruz,Female,53,Cagayan de Oro,Northern Mindanao,1297,32,7,2914,39,72,TikTok Shop,GCash,Payday (15th and 30th)
+C0467,Miguel Villanueva,Male,49,Manila,NCR,1242,31,6,2127,12,70,Puregold,Cash,Payday (15th and 30th)
+C0468,Nathaniel Dela Cruz,Male,44,Cagayan de Oro,Northern Mindanao,554,46,23,1222,49,28,TikTok Shop,Cash on delivery,Double-date sales
+C0469,Althea Mendoza,Female,20,Legazpi City,Bicol,402,54,15,1432,31,43,Sari-sari store,Cash,Christmas (ber months)
+C0470,Divina Flores,Female,62,Legazpi City,Bicol,284,20,21,340,21,64,Palengke,Cash,Payday (15th and 30th)
+C0471,Princess Bautista,Female,55,Quezon City,NCR,310,29,16,619,5,35,Puregold,Cash,Payday (15th and 30th)
+C0472,Jericho Panganiban,Male,41,Daet,Bicol,1022,27,10,1970,43,68,Palengke,GCash,Payday (15th and 30th)
+C0473,Jasmine Macaraeg,Female,41,Baguio City,Cordillera,504,41,19,1065,50,40,Palengke,Cash,Back to school
+C0474,Dindo Aquino,Male,55,Cebu City,Central Visayas,215,30,17,817,5,72,Puregold,Cash,Payday (15th and 30th)
+C0475,Miguel Aquino,Male,68,Cebu City,Central Visayas,988,15,8,2386,38,59,Puregold,Cash,Payday (15th and 30th)
+C0476,Rodel Manalo,Male,27,Calamba,Calabarzon,218,66,46,836,69,10,Lazada,Cash on delivery,Christmas (ber months)
+C0477,Carlo Mendoza,Male,53,Legazpi City,Bicol,384,22,16,1006,11,39,SM Mall,Cash,Payday (15th and 30th)
+C0478,Arnel Abad,Male,23,San Fernando,Central Luzon,251,91,44,654,73,17,TikTok Shop,GCash,Payday (15th and 30th)
+C0479,Rhea Mendoza,Female,32,Cebu City,Central Visayas,587,32,24,1215,35,63,SM Mall,Cash,Christmas (ber months)
+C0480,Carlo Navarro,Male,53,Zamboanga City,Zamboanga Peninsula,1125,16,9,2304,31,80,Palengke,GCash,Christmas (ber months)
+C0481,Marites Villanueva,Female,41,Cagayan de Oro,Northern Mindanao,611,50,21,1182,54,61,Shopee,GCash,Payday (15th and 30th)
+C0482,Rhea Castillo,Female,45,Quezon City,NCR,535,41,19,1137,53,3,Lazada,GCash,Christmas (ber months)
+C0483,Jasmine Panganiban,Female,50,Legazpi City,Bicol,357,30,18,864,3,25,Puregold,Cash,Christmas (ber months)
+C0484,Rhea Santos,Female,29,Calamba,Calabarzon,554,51,17,1271,50,59,Shopee,Credit card,Double-date sales
+C0485,Rowena Abad,Female,33,Cagayan de Oro,Northern Mindanao,847,80,23,3869,62,11,SM Mall,GCash,Payday (15th and 30th)
+C0486,Miguel Dela Cruz,Male,38,Manila,NCR,1167,93,30,3238,46,25,Shopee,GCash,Payday (15th and 30th)
+C0487,Jericho Villanueva,Male,46,Zamboanga City,Zamboanga Peninsula,930,17,8,3186,37,100,Shopee,Maya,Christmas (ber months)
+C0488,Dindo Villanueva,Male,22,Cebu City,Central Visayas,221,80,42,616,86,11,Lazada,Maya,Payday (15th and 30th)
+C0489,Divina Reyes,Female,52,San Fernando,Central Luzon,1261,26,4,3051,30,90,SM Mall,Cash,Payday (15th and 30th)
+C0490,Arnel Garcia,Male,40,Naga City,Bicol,850,70,29,4172,52,18,SM Mall,Cash,Back to school
+C0491,Camille Flores,Female,22,San Fernando,Central Luzon,275,87,42,870,57,10,Shopee,GCash,Payday (15th and 30th)
+C0492,Angelica Reyes,Female,25,Quezon City,NCR,180,72,33,1026,71,13,TikTok Shop,GCash,Double-date sales
+C0493,Arnel Navarro,Male,49,Davao City,Davao,1011,23,7,2530,35,63,Palengke,Debit card,Payday (15th and 30th)
+C0494,Juan Macaraeg,Male,30,Legazpi City,Bicol,457,40,14,1540,53,37,Puregold,Cash,Back to school
+C0495,Camille Macaraeg,Female,34,Legazpi City,Bicol,1124,81,31,2919,53,14,Sari-sari store,Cash,Payday (15th and 30th)
+C0496,Mark Panganiban,Male,49,Cebu City,Central Visayas,527,50,22,1109,43,67,Shopee,Credit card,Payday (15th and 30th)
+C0497,Marites Abad,Female,41,Iloilo City,Western Visayas,642,45,23,816,45,35,Lazada,GCash,Payday (15th and 30th)
+C0498,Divina Bautista,Female,21,Davao City,Davao,219,73,47,452,83,1,Shopee,GCash,Christmas (ber months)
+C0499,Mark Macaraeg,Male,31,Baguio City,Cordillera,1188,79,29,2786,65,11,Shopee,Cash on delivery,Payday (15th and 30th)
+C0500,Camille Bautista,Female,61,Quezon City,NCR,182,41,9,925,14,61,SM Mall,Cash,Back to school
+C0501,Marites Manalo,Female,45,Lucena City,Calabarzon,378,50,23,1381,56,30,Lazada,GCash,Christmas (ber months)
+C0502,Joshua Manalo,Male,26,Quezon City,NCR,161,72,40,648,93,14,TikTok Shop,Cash on delivery,Christmas (ber months)
+C0503,Juan Flores,Male,21,Cebu City,Central Visayas,343,89,43,795,92,5,TikTok Shop,Cash on delivery,Christmas (ber months)
+C0504,Liza Dela Cruz,Female,48,San Fernando,Central Luzon,492,49,26,1983,41,31,SM Mall,Debit card,Christmas (ber months)
+C0505,Rodel Bautista,Male,53,Lucena City,Calabarzon,335,47,17,572,1,41,Palengke,Cash,Payday (15th and 30th)
+C0506,Maria Dela Cruz,Female,23,Calamba,Calabarzon,246,74,33,680,65,11,TikTok Shop,Credit card,Town fiesta
+C0507,Dindo Mendoza,Male,56,Iloilo City,Western Visayas,928,25,7,2886,28,93,Sari-sari store,GCash,Christmas (ber months)
+C0508,Rhea Cruz,Female,25,Calamba,Calabarzon,279,75,41,370,70,18,Shopee,GCash,Payday (15th and 30th)
+C0509,Liza Cruz,Female,48,Calamba,Calabarzon,812,26,5,2425,44,70,Lazada,Cash on delivery,Payday (15th and 30th)
+C0510,Jose Abad,Male,43,Lucena City,Calabarzon,1110,7,7,3074,45,81,Shopee,GCash,Payday (15th and 30th)
+C0511,Nathaniel Panganiban,Male,36,Davao City,Davao,437,43,26,1197,53,49,Lazada,Credit card,Christmas (ber months)
+C0512,Miguel Cruz,Male,39,Manila,NCR,458,62,26,1254,44,56,SM Mall,Cash,Payday (15th and 30th)
+C0513,Nathaniel Santos,Male,33,San Fernando,Central Luzon,605,42,14,1450,40,39,SM Mall,Cash,Back to school
+C0514,Joshua Garcia,Male,46,Naga City,Bicol,481,65,8,1616,26,50,Sari-sari store,Cash,Payday (15th and 30th)
+C0515,Andrea Cruz,Female,43,Quezon City,NCR,904,32,7,2425,41,78,Shopee,Cash on delivery,Christmas (ber months)
+C0516,Dindo Bautista,Male,59,Tacloban City,Eastern Visayas,1011,19,9,3203,30,79,SM Mall,Cash,Payday (15th and 30th)
+C0517,Divina Castillo,Female,36,Tacloban City,Eastern Visayas,1105,81,22,2810,56,17,Lazada,Cash on delivery,Christmas (ber months)
+C0518,Jasmine Ramos,Female,55,San Fernando,Central Luzon,1096,13,6,3088,30,60,Puregold,Cash,Christmas (ber months)
+C0519,Angelica Ramos,Female,29,Cagayan de Oro,Northern Mindanao,394,57,20,1759,31,50,Palengke,Cash,Payday (15th and 30th)
+C0520,Miguel Bautista,Male,21,Lucena City,Calabarzon,289,85,25,747,83,14,Lazada,GCash,Back to school
+C0521,Althea Flores,Female,18,Legazpi City,Bicol,364,67,40,502,68,17,Shopee,Cash on delivery,Payday (15th and 30th)
+C0522,Liza Mendoza,Female,50,Naga City,Bicol,1047,29,7,1754,25,87,SM Mall,Cash,Payday (15th and 30th)
+C0523,Andrea Ramos,Female,45,Legazpi City,Bicol,585,35,17,1367,30,19,SM Mall,GCash,Town fiesta
+C0524,Althea Aquino,Female,58,Tacloban City,Eastern Visayas,661,53,22,1271,46,33,Shopee,GCash,Payday (15th and 30th)
+C0525,Miguel Panganiban,Male,62,Cagayan de Oro,Northern Mindanao,831,26,8,2664,16,55,Sari-sari store,Debit card,Payday (15th and 30th)
+C0526,Dindo Garcia,Male,25,Naga City,Bicol,313,86,31,290,75,12,Lazada,Cash on delivery,Payday (15th and 30th)
+C0527,Ramon Navarro,Male,48,Baguio City,Cordillera,387,38,25,1589,51,14,Shopee,GCash,Payday (15th and 30th)
+C0528,Ramon Mendoza,Male,36,Naga City,Bicol,436,49,19,1197,41,44,Lazada,Maya,Town fiesta
+C0529,Marites Panganiban,Female,57,Davao City,Davao,1004,31,11,2240,46,130,Lazada,GCash,Double-date sales
+C0530,Ramon Ramos,Male,30,Naga City,Bicol,1118,90,34,2579,55,11,Shopee,GCash,Double-date sales
+C0531,Andrea Dela Cruz,Female,33,Cebu City,Central Visayas,290,56,39,1061,77,20,Shopee,GCash,Payday (15th and 30th)
+C0532,Joshua Manalo,Male,43,Naga City,Bicol,984,15,11,2046,21,76,Palengke,GCash,Christmas (ber months)
+C0533,Marites Navarro,Female,56,Tacloban City,Eastern Visayas,1438,26,16,3401,47,73,Shopee,Maya,Christmas (ber months)
+C0534,Divina Reyes,Female,39,Cagayan de Oro,Northern Mindanao,833,92,17,2787,49,10,Palengke,Cash,Town fiesta
+C0535,Renato Cruz,Male,40,Iloilo City,Western Visayas,980,24,8,3354,36,48,TikTok Shop,GCash,Payday (15th and 30th)
+C0536,Maria Macaraeg,Female,40,Lucena City,Calabarzon,1083,82,33,3257,61,23,TikTok Shop,Cash on delivery,Double-date sales
+C0537,Rowena Santos,Female,26,Davao City,Davao,171,74,30,489,91,10,Shopee,GCash,Town fiesta
+C0538,Miguel Mendoza,Male,31,Lucena City,Calabarzon,1383,83,32,3278,76,8,Lazada,GCash,Payday (15th and 30th)
+C0539,Ramon Macaraeg,Male,58,Tacloban City,Eastern Visayas,1331,31,7,2725,26,79,SM Mall,Cash,Payday (15th and 30th)
+C0540,Rhea Santos,Female,56,Davao City,Davao,365,44,20,1722,64,21,TikTok Shop,GCash,Payday (15th and 30th)
+C0541,Bea Cruz,Female,26,Baguio City,Cordillera,257,80,43,559,82,13,Lazada,GCash,Back to school
+C0542,Rowena Bautista,Female,21,Cebu City,Central Visayas,294,83,46,623,74,15,Lazada,Maya,Christmas (ber months)
+C0543,Princess Reyes,Female,69,Davao City,Davao,383,30,9,979,6,48,Puregold,Cash,Christmas (ber months)
+C0544,Rhea Aquino,Female,25,Legazpi City,Bicol,233,77,37,537,73,4,Lazada,GCash,Back to school
+C0545,Arnel Castillo,Male,40,Daet,Bicol,1072,28,13,2773,25,55,Puregold,GCash,Christmas (ber months)
+C0546,Jose Mendoza,Male,41,Manila,NCR,412,40,18,1254,32,59,Lazada,GCash,Back to school
+C0547,Rhea Reyes,Female,34,Legazpi City,Bicol,1119,80,37,2416,55,20,TikTok Shop,GCash,Payday (15th and 30th)
+C0548,Divina Abad,Female,24,Cagayan de Oro,Northern Mindanao,307,63,40,758,81,10,TikTok Shop,Maya,Payday (15th and 30th)
+C0549,Joy Abad,Female,25,Cagayan de Oro,Northern Mindanao,956,81,24,3328,59,13,Sari-sari store,Cash,Payday (15th and 30th)
+C0550,Camille Castillo,Female,18,Quezon City,NCR,198,79,28,726,87,10,Lazada,Credit card,Town fiesta
+C0551,Camille Cruz,Female,58,Lucena City,Calabarzon,341,21,16,536,19,41,Puregold,Cash,Christmas (ber months)
+C0552,Kristine Dela Cruz,Female,47,Iloilo City,Western Visayas,431,45,18,1059,37,32,Sari-sari store,Cash,Payday (15th and 30th)
+C0553,Jose Flores,Male,36,Manila,NCR,1121,84,32,3730,61,14,Lazada,GCash,Christmas (ber months)
+C0554,Rowena Ramos,Female,26,Naga City,Bicol,1005,95,25,3339,81,15,Shopee,GCash,Town fiesta
+C0555,Princess Manalo,Female,35,Cebu City,Central Visayas,799,74,18,2984,56,27,Puregold,GCash,Christmas (ber months)
+C0556,Jericho Ramos,Male,24,Iloilo City,Western Visayas,287,68,40,502,79,8,Shopee,GCash,Christmas (ber months)
+C0557,Divina Dela Cruz,Female,26,Naga City,Bicol,246,73,42,942,69,20,Shopee,GCash,Town fiesta
+C0558,Andrea Cruz,Female,25,Tacloban City,Eastern Visayas,388,97,45,755,65,5,Puregold,Cash,Christmas (ber months)
+C0559,Bea Castillo,Female,32,San Fernando,Central Luzon,1284,74,35,3322,69,12,TikTok Shop,Cash on delivery,Christmas (ber months)
+C0560,Christian Salazar,Male,30,Davao City,Davao,287,71,36,737,73,21,Lazada,GCash,Double-date sales
+C0561,Rhea Salazar,Female,49,Davao City,Davao,1245,40,10,2255,30,78,Lazada,Cash on delivery,Back to school
+C0562,Divina Garcia,Female,43,Iloilo City,Western Visayas,1132,89,28,2448,65,19,TikTok Shop,Cash on delivery,Christmas (ber months)
+C0563,Divina Macaraeg,Female,51,Quezon City,NCR,358,29,12,539,1,23,Palengke,Cash,Payday (15th and 30th)
+C0564,Joy Navarro,Female,35,Quezon City,NCR,1265,84,32,2974,55,16,TikTok Shop,GCash,Double-date sales
+C0565,Andrea Ramos,Female,48,Iloilo City,Western Visayas,377,63,18,1458,48,23,SM Mall,GCash,Christmas (ber months)
+C0566,Divina Ramos,Female,59,Daet,Bicol,270,46,13,563,19,30,Sari-sari store,Cash,Back to school
+C0567,Nathaniel Abad,Male,31,Calamba,Calabarzon,1016,65,19,3125,49,21,Sari-sari store,Cash,Payday (15th and 30th)
+C0568,Arnel Bautista,Male,33,Baguio City,Cordillera,1056,87,37,3577,67,22,Shopee,GCash,Christmas (ber months)
+C0569,Divina Flores,Female,36,Zamboanga City,Zamboanga Peninsula,578,62,30,881,49,27,Palengke,Cash,Payday (15th and 30th)
+C0570,Arnel Navarro,Male,37,Tacloban City,Eastern Visayas,587,44,7,1155,39,56,TikTok Shop,Cash on delivery,Christmas (ber months)
+C0571,Dindo Dela Cruz,Male,48,Davao City,Davao,578,37,18,1350,51,20,Sari-sari store,GCash,Town fiesta
+C0572,Paolo Manalo,Male,31,Legazpi City,Bicol,1232,78,22,2835,44,11,Lazada,Maya,Double-date sales
+C0573,Rodel Aquino,Male,39,Lucena City,Calabarzon,1360,23,9,3279,21,47,Sari-sari store,Cash,Christmas (ber months)
+C0574,Mark Aquino,Male,43,Calamba,Calabarzon,194,18,17,793,1,61,Palengke,Debit card,Back to school
+C0575,Althea Mendoza,Female,52,Tacloban City,Eastern Visayas,381,12,7,720,3,75,SM Mall,GCash,Christmas (ber months)
+C0576,Althea Panganiban,Female,46,San Fernando,Central Luzon,447,47,30,1479,30,47,TikTok Shop,Cash on delivery,Christmas (ber months)
+C0577,Renato Mendoza,Male,32,Calamba,Calabarzon,1291,74,24,2801,54,10,SM Mall,GCash,Christmas (ber months)
+C0578,Andrea Navarro,Female,61,Tacloban City,Eastern Visayas,165,14,15,693,9,80,Palengke,GCash,Christmas (ber months)
+C0579,Nathaniel Ramos,Male,33,Cebu City,Central Visayas,357,81,33,809,71,12,TikTok Shop,Credit card,Town fiesta
+C0580,Marites Panganiban,Female,45,Cagayan de Oro,Northern Mindanao,528,56,26,1344,50,62,Shopee,GCash,Christmas (ber months)
+C0581,Princess Macaraeg,Female,58,San Fernando,Central Luzon,255,28,15,634,15,57,Sari-sari store,Cash,Town fiesta
+C0582,Jose Santos,Male,41,Naga City,Bicol,1173,75,29,3196,43,14,SM Mall,Cash,Payday (15th and 30th)
+C0583,Jose Macaraeg,Male,60,Cagayan de Oro,Northern Mindanao,347,25,14,860,4,43,SM Mall,Debit card,Christmas (ber months)
+C0584,Camille Castillo,Female,55,Legazpi City,Bicol,972,20,9,3184,33,42,SM Mall,Debit card,Back to school
+C0585,Camille Reyes,Female,34,Daet,Bicol,451,38,23,1335,56,30,Lazada,Credit card,Double-date sales
+C0586,Princess Aquino,Female,43,Tacloban City,Eastern Visayas,835,31,14,2272,30,75,Sari-sari store,Cash,Payday (15th and 30th)
+C0587,Joshua Santos,Male,47,Manila,NCR,420,16,14,657,12,48,Palengke,Cash,Payday (15th and 30th)
+C0588,Angelica Dela Cruz,Female,51,Cebu City,Central Visayas,312,29,9,661,5,60,Puregold,Cash,Payday (15th and 30th)
+C0589,Carlo Bautista,Male,55,Naga City,Bicol,1055,29,12,3401,42,88,SM Mall,Cash,Christmas (ber months)
+C0590,Jericho Villanueva,Male,22,Iloilo City,Western Visayas,340,74,30,654,62,7,SM Mall,Cash,Payday (15th and 30th)
+C0591,Marites Mendoza,Female,21,Manila,NCR,319,79,33,545,85,4,Shopee,GCash,Double-date sales
+C0592,Nathaniel Castillo,Male,24,Zamboanga City,Zamboanga Peninsula,160,71,36,359,64,10,Shopee,Credit card,Christmas (ber months)
+C0593,Kristine Abad,Female,28,Cebu City,Central Visayas,497,54,21,832,48,64,Palengke,GCash,Town fiesta
+C0594,Rodel Panganiban,Male,52,Zamboanga City,Zamboanga Peninsula,379,36,13,918,15,53,Sari-sari store,Cash,Payday (15th and 30th)
+C0595,Princess Mendoza,Female,24,Tacloban City,Eastern Visayas,267,72,33,492,75,19,TikTok Shop,GCash,Christmas (ber months)
+C0596,Bea Castillo,Female,42,Davao City,Davao,453,44,20,999,44,52,Lazada,GCash,Back to school
+C0597,Ramon Santos,Male,61,Naga City,Bicol,315,13,17,862,24,47,Shopee,Maya,Double-date sales
+C0598,Divina Villanueva,Female,39,Tacloban City,Eastern Visayas,987,20,9,2647,12,80,Palengke,Cash,Christmas (ber months)
+C0599,Jose Macaraeg,Male,29,Cebu City,Central Visayas,382,48,20,1403,48,38,Sari-sari store,Cash,Christmas (ber months)
+C0600,Ramon Cruz,Male,37,Quezon City,NCR,1243,80,30,3363,52,10,TikTok Shop,Cash on delivery,Christmas (ber months)
+C0601,Camille Manalo,Female,24,Lucena City,Calabarzon,187,90,28,620,82,7,Shopee,GCash,Payday (15th and 30th)
+C0602,Andrea Flores,Female,47,Cebu City,Central Visayas,240,21,10,843,21,33,Puregold,Cash,Christmas (ber months)
+C0603,Rowena Mendoza,Female,38,Legazpi City,Bicol,1223,32,3,2559,22,150,Palengke,GCash,Back to school
+C0604,Christian Abad,Male,35,Legazpi City,Bicol,566,81,20,4561,68,21,TikTok Shop,Cash on delivery,Double-date sales
+C0605,Renato Mendoza,Male,22,Cagayan de Oro,Northern Mindanao,337,72,49,535,76,15,Shopee,Cash on delivery,Payday (15th and 30th)
+C0606,Rowena Panganiban,Female,25,Tacloban City,Eastern Visayas,186,68,37,513,81,16,TikTok Shop,GCash,Town fiesta
+C0607,Althea Reyes,Female,22,San Fernando,Central Luzon,205,75,44,553,68,11,Lazada,GCash,Back to school
+C0608,Jasmine Cruz,Female,57,Tacloban City,Eastern Visayas,390,35,15,1111,14,37,SM Mall,Cash,Christmas (ber months)
+C0609,Liza Salazar,Female,46,Lucena City,Calabarzon,448,25,16,1366,30,39,SM Mall,Debit card,Payday (15th and 30th)
+C0610,Rhea Aquino,Female,42,Iloilo City,Western Visayas,652,46,14,1340,27,22,SM Mall,Cash,Payday (15th and 30th)
+C0611,Christian Cruz,Male,33,Calamba,Calabarzon,1038,83,24,4131,65,14,Lazada,Credit card,Double-date sales
+C0612,Andrea Dela Cruz,Female,28,Manila,NCR,262,76,28,1028,84,13,Lazada,GCash,Payday (15th and 30th)
+C0613,Maria Mendoza,Female,38,Legazpi City,Bicol,554,45,21,1168,50,35,SM Mall,Debit card,Back to school
+C0614,Bea Dela Cruz,Female,58,Quezon City,NCR,206,34,10,878,11,35,Puregold,Cash,Back to school
+C0615,Bea Salazar,Female,53,Quezon City,NCR,892,16,12,2828,1,60,Palengke,Cash,Payday (15th and 30th)
+C0616,Jose Manalo,Male,33,Manila,NCR,1262,100,34,3391,50,11,Shopee,Credit card,Christmas (ber months)
+C0617,Rhea Reyes,Female,71,Baguio City,Cordillera,258,43,19,919,18,46,Sari-sari store,GCash,Payday (15th and 30th)
+C0618,Althea Castillo,Female,33,Daet,Bicol,1060,80,36,3547,47,7,Lazada,Cash on delivery,Christmas (ber months)
+C0619,Christian Macaraeg,Male,36,Quezon City,NCR,1189,33,7,2645,50,67,SM Mall,Cash,Town fiesta
+C0620,Maria Aquino,Female,37,Davao City,Davao,1073,100,24,3996,62,22,Lazada,GCash,Town fiesta
+C0621,Maria Salazar,Female,26,Manila,NCR,120,82,40,955,77,6,Lazada,Cash on delivery,Double-date sales
+C0622,Andrea Reyes,Female,63,San Fernando,Central Luzon,405,46,9,498,7,48,Palengke,Cash,Payday (15th and 30th)
+C0623,Rowena Manalo,Female,32,Naga City,Bicol,435,46,18,1005,48,38,Palengke,Cash,Payday (15th and 30th)
+C0624,Jasmine Castillo,Female,68,Quezon City,NCR,472,42,17,717,4,36,Palengke,Cash,Payday (15th and 30th)
+C0625,Arnel Manalo,Male,34,Zamboanga City,Zamboanga Peninsula,586,49,23,1098,55,21,Lazada,Cash on delivery,Payday (15th and 30th)
+C0626,Andrea Abad,Female,28,San Fernando,Central Luzon,1070,80,26,3036,58,16,Shopee,Cash on delivery,Payday (15th and 30th)
+C0627,Jose Manalo,Male,26,Daet,Bicol,255,62,37,708,83,11,Shopee,Maya,Payday (15th and 30th)
+C0628,Camille Reyes,Female,37,Iloilo City,Western Visayas,755,48,21,1153,61,16,SM Mall,Cash,Payday (15th and 30th)
+C0629,Angelica Navarro,Female,40,Tacloban City,Eastern Visayas,439,49,13,850,57,77,SM Mall,GCash,Christmas (ber months)
+C0630,Nathaniel Bautista,Male,55,Quezon City,NCR,216,21,19,559,13,67,SM Mall,Debit card,Payday (15th and 30th)
+C0631,Rowena Garcia,Female,44,Daet,Bicol,1154,76,21,2607,63,8,Shopee,Maya,Town fiesta
+C0632,Princess Mendoza,Female,20,Davao City,Davao,289,66,30,557,67,13,Lazada,Cash on delivery,Double-date sales
+C0633,Rodel Castillo,Male,23,Calamba,Calabarzon,287,75,45,376,75,14,Shopee,Cash on delivery,Double-date sales
+C0634,Camille Flores,Female,27,Cagayan de Oro,Northern Mindanao,242,80,23,847,97,15,Lazada,Cash on delivery,Double-date sales
+C0635,Jasmine Panganiban,Female,53,Quezon City,NCR,1055,19,12,3292,21,80,Sari-sari store,Cash,Payday (15th and 30th)
+C0636,Nathaniel Santos,Male,54,Quezon City,NCR,323,43,12,317,19,47,Sari-sari store,Cash,Christmas (ber months)
+C0637,Joy Bautista,Female,35,Tacloban City,Eastern Visayas,408,47,25,1310,44,34,Lazada,Credit card,Christmas (ber months)
+C0638,Ramon Villanueva,Male,41,Legazpi City,Bicol,1213,80,33,3376,47,11,Lazada,Cash on delivery,Christmas (ber months)
+C0639,Princess Abad,Female,23,Daet,Bicol,221,67,26,657,71,17,Lazada,Cash on delivery,Double-date sales
+C0640,Joshua Dela Cruz,Male,19,Tacloban City,Eastern Visayas,218,94,34,829,79,11,TikTok Shop,GCash,Double-date sales
+C0641,Liza Dela Cruz,Female,32,Cagayan de Oro,Northern Mindanao,1179,85,34,2523,66,19,TikTok Shop,GCash,Payday (15th and 30th)
+C0642,Nathaniel Salazar,Male,56,Zamboanga City,Zamboanga Peninsula,311,19,17,705,11,72,Palengke,Cash,Payday (15th and 30th)
+C0643,Juan Flores,Male,46,Naga City,Bicol,420,37,10,980,13,59,SM Mall,GCash,Town fiesta
+C0644,Andrea Mendoza,Female,56,Legazpi City,Bicol,312,6,13,1048,11,33,Puregold,Cash,Town fiesta
+C0645,Andrea Reyes,Female,22,Quezon City,NCR,284,77,34,479,89,11,Shopee,Credit card,Payday (15th and 30th)
+C0646,Jose Aquino,Male,41,Iloilo City,Western Visayas,432,36,23,1705,41,1,Lazada,GCash,Payday (15th and 30th)
+C0647,Camille Manalo,Female,37,Cagayan de Oro,Northern Mindanao,1064,100,41,2099,61,19,Shopee,Cash on delivery,Payday (15th and 30th)
+C0648,Divina Castillo,Female,56,Davao City,Davao,430,27,14,538,12,58,Sari-sari store,Cash,Payday (15th and 30th)
+C0649,Arnel Santos,Male,64,Quezon City,NCR,283,19,16,464,11,74,SM Mall,Cash,Payday (15th and 30th)
+C0650,Kristine Ramos,Female,53,Cagayan de Oro,Northern Mindanao,369,44,8,440,23,37,Puregold,GCash,Payday (15th and 30th)
+C0651,Camille Villanueva,Female,52,Calamba,Calabarzon,554,41,18,1169,44,15,Sari-sari store,Cash,Payday (15th and 30th)
+C0652,Joy Castillo,Female,25,Naga City,Bicol,1176,70,34,2820,64,19,Lazada,GCash,Payday (15th and 30th)
+C0653,Liza Castillo,Female,25,Manila,NCR,973,85,33,3599,57,14,Shopee,GCash,Payday (15th and 30th)
+C0654,Jose Macaraeg,Male,54,Naga City,Bicol,1245,17,10,2985,25,72,Palengke,Cash,Payday (15th and 30th)
+C0655,Jericho Villanueva,Male,20,Iloilo City,Western Visayas,292,68,31,697,85,11,Lazada,GCash,Payday (15th and 30th)
+C0656,Camille Ramos,Female,33,Zamboanga City,Zamboanga Peninsula,431,45,25,1213,33,47,Sari-sari store,Cash,Christmas (ber months)
+C0657,Joshua Flores,Male,35,Naga City,Bicol,414,28,25,1400,22,20,Palengke,Cash,Payday (15th and 30th)
+C0658,Nathaniel Manalo,Male,25,Naga City,Bicol,382,58,23,895,59,29,Shopee,GCash,Double-date sales
+C0659,Kristine Navarro,Female,47,Legazpi City,Bicol,1152,24,11,2411,35,22,SM Mall,GCash,Christmas (ber months)
+C0660,Andrea Aquino,Female,57,Legazpi City,Bicol,349,39,19,582,11,25,Sari-sari store,Debit card,Payday (15th and 30th)
+C0661,Bea Abad,Female,27,San Fernando,Central Luzon,621,46,23,1095,33,35,SM Mall,Cash,Payday (15th and 30th)
+C0662,Angelica Aquino,Female,57,San Fernando,Central Luzon,330,19,11,833,28,61,Shopee,GCash,Town fiesta
+C0663,Juan Macaraeg,Male,56,Zamboanga City,Zamboanga Peninsula,293,41,9,1039,10,44,Palengke,Debit card,Christmas (ber months)
+C0664,Joy Mendoza,Female,55,Manila,NCR,1258,16,10,3502,18,68,SM Mall,Cash,Christmas (ber months)
+C0665,Maria Cruz,Female,50,Cagayan de Oro,Northern Mindanao,545,74,30,1491,48,31,Lazada,GCash,Town fiesta
+C0666,Rowena Abad,Female,24,Tacloban City,Eastern Visayas,1143,79,24,2552,67,23,Lazada,Maya,Town fiesta
+C0667,Dindo Mendoza,Male,38,Davao City,Davao,581,59,23,1856,49,10,SM Mall,Cash,Payday (15th and 30th)
+C0668,Paolo Manalo,Male,24,Legazpi City,Bicol,495,45,23,1159,49,33,Puregold,Cash,Payday (15th and 30th)
+C0669,Angelica Castillo,Female,43,Manila,NCR,430,55,20,1558,12,49,SM Mall,Cash,Payday (15th and 30th)
+C0670,Arnel Dela Cruz,Male,38,Cagayan de Oro,Northern Mindanao,951,84,29,3233,71,5,Puregold,Cash,Payday (15th and 30th)
+C0671,Divina Reyes,Female,51,Tacloban City,Eastern Visayas,456,56,21,1429,46,49,Lazada,Maya,Christmas (ber months)
+C0672,Joshua Abad,Male,25,Calamba,Calabarzon,303,72,28,678,69,6,Palengke,Cash,Christmas (ber months)
+C0673,Rowena Reyes,Female,27,Davao City,Davao,331,83,40,621,72,13,TikTok Shop,GCash,Payday (15th and 30th)
+C0674,Ramon Macaraeg,Male,40,Tacloban City,Eastern Visayas,828,77,22,3309,87,6,Shopee,GCash,Payday (15th and 30th)
+C0675,Carlo Manalo,Male,63,Legazpi City,Bicol,210,23,13,905,17,74,Sari-sari store,Cash,Christmas (ber months)
+C0676,Rowena Mendoza,Female,51,Naga City,Bicol,782,14,9,2234,33,51,Lazada,Credit card,Payday (15th and 30th)
+C0677,Mark Cruz,Male,48,Calamba,Calabarzon,460,47,18,1607,37,47,TikTok Shop,Maya,Payday (15th and 30th)
+C0678,Joshua Manalo,Male,30,Baguio City,Cordillera,178,91,32,585,77,15,Lazada,GCash,Christmas (ber months)
+C0679,Miguel Aquino,Male,38,Legazpi City,Bicol,1222,71,15,3352,75,9,Shopee,Credit card,Back to school
+C0680,Joy Cruz,Female,43,Daet,Bicol,1259,16,10,2777,35,69,Palengke,GCash,Christmas (ber months)
+C0681,Joy Aquino,Female,54,Naga City,Bicol,1281,13,3,3210,29,1,SM Mall,Cash,Town fiesta
+C0682,Andrea Garcia,Female,26,Lucena City,Calabarzon,1289,70,28,3117,62,17,Puregold,Cash,Christmas (ber months)
+C0683,Renato Ramos,Male,33,Quezon City,NCR,459,55,13,1070,39,57,Shopee,Cash on delivery,Christmas (ber months)
+C0684,Maria Flores,Female,58,Lucena City,Calabarzon,406,15,13,544,9,27,Sari-sari store,Cash,Payday (15th and 30th)
+C0685,Marites Panganiban,Female,47,Manila,NCR,888,25,14,2716,45,52,Palengke,GCash,Payday (15th and 30th)
+C0686,Rhea Abad,Female,44,Iloilo City,Western Visayas,590,57,15,1387,46,32,Lazada,GCash,Double-date sales
+C0687,Jasmine Cruz,Female,30,Calamba,Calabarzon,690,84,41,2323,67,17,Lazada,GCash,Christmas (ber months)
+C0688,Marites Aquino,Female,36,Manila,NCR,967,83,36,3816,64,16,Lazada,Cash on delivery,Payday (15th and 30th)
+C0689,Andrea Aquino,Female,31,Iloilo City,Western Visayas,646,85,23,2348,55,6,Puregold,GCash,Back to school
+C0690,Andrea Macaraeg,Female,51,Daet,Bicol,359,29,15,925,13,19,Sari-sari store,Debit card,Payday (15th and 30th)
+C0691,Althea Reyes,Female,44,Zamboanga City,Zamboanga Peninsula,1029,10,9,2135,30,81,Sari-sari store,GCash,Payday (15th and 30th)
+C0692,Althea Dela Cruz,Female,46,Zamboanga City,Zamboanga Peninsula,972,18,10,2043,11,92,Sari-sari store,Cash,Christmas (ber months)
+C0693,Paolo Panganiban,Male,20,Lucena City,Calabarzon,270,63,47,783,85,7,Lazada,Maya,Christmas (ber months)
+C0694,Mark Ramos,Male,30,Cagayan de Oro,Northern Mindanao,430,48,17,1577,54,40,Puregold,GCash,Payday (15th and 30th)
+C0695,Renato Garcia,Male,40,Calamba,Calabarzon,315,51,13,1309,29,42,SM Mall,Cash,Christmas (ber months)
+C0696,Althea Castillo,Female,46,Cagayan de Oro,Northern Mindanao,1203,16,5,2225,37,67,TikTok Shop,Maya,Payday (15th and 30th)
+C0697,Jericho Mendoza,Male,57,Cebu City,Central Visayas,988,30,10,2690,44,60,SM Mall,Debit card,Payday (15th and 30th)
+C0698,Jose Panganiban,Male,39,Calamba,Calabarzon,1055,7,14,2670,30,91,Puregold,Cash,Payday (15th and 30th)
+C0699,Juan Reyes,Male,49,Daet,Bicol,593,59,21,689,35,43,Lazada,GCash,Back to school
+C0700,Jose Bautista,Male,52,Quezon City,NCR,926,22,14,2498,31,70,TikTok Shop,GCash,Payday (15th and 30th)
+C0701,Andrea Reyes,Female,41,Tacloban City,Eastern Visayas,477,59,22,1411,67,42,Shopee,GCash,Payday (15th and 30th)
+C0702,Mark Navarro,Male,35,Calamba,Calabarzon,557,43,12,1147,61,53,Shopee,GCash,Payday (15th and 30th)
+C0703,Maria Mendoza,Female,21,Baguio City,Cordillera,217,77,38,808,67,11,Shopee,GCash,Back to school
+C0704,Divina Panganiban,Female,21,Naga City,Bicol,253,75,47,594,89,17,Lazada,Cash on delivery,Double-date sales
+C0705,Jericho Panganiban,Male,66,Manila,NCR,253,19,10,892,12,46,SM Mall,Cash,Payday (15th and 30th)
+C0706,Princess Panganiban,Female,54,Daet,Bicol,274,40,15,518,20,39,Puregold,Cash,Christmas (ber months)
+C0707,Christian Garcia,Male,25,Zamboanga City,Zamboanga Peninsula,227,71,36,476,73,9,TikTok Shop,GCash,Christmas (ber months)
+C0708,Rodel Santos,Male,75,Baguio City,Cordillera,313,31,12,837,7,49,Palengke,Cash,Christmas (ber months)
+C0709,Jasmine Villanueva,Female,51,Davao City,Davao,1277,23,7,2123,33,96,Palengke,Debit card,Payday (15th and 30th)
+C0710,Princess Macaraeg,Female,40,Naga City,Bicol,835,86,22,3593,65,9,Lazada,GCash,Back to school
+C0711,Liza Salazar,Female,34,Legazpi City,Bicol,1315,35,9,3444,33,85,TikTok Shop,Cash on delivery,Payday (15th and 30th)
+C0712,Arnel Reyes,Male,37,Legazpi City,Bicol,1097,72,21,3227,61,10,SM Mall,Cash,Payday (15th and 30th)
+C0713,Liza Navarro,Female,55,San Fernando,Central Luzon,718,25,11,1698,33,99,Sari-sari store,Cash,Payday (15th and 30th)
+C0714,Bea Panganiban,Female,43,Davao City,Davao,690,30,6,3141,26,77,SM Mall,GCash,Christmas (ber months)
+C0715,Rodel Macaraeg,Male,52,Cebu City,Central Visayas,1108,19,10,2334,46,74,Lazada,GCash,Christmas (ber months)
+C0716,Camille Navarro,Female,48,Baguio City,Cordillera,1045,7,12,2201,20,63,Palengke,Cash,Christmas (ber months)
+C0717,Marites Manalo,Female,37,Zamboanga City,Zamboanga Peninsula,560,49,24,548,43,29,Lazada,GCash,Christmas (ber months)
+C0718,Princess Manalo,Female,26,Legazpi City,Bicol,1130,78,25,3384,69,26,Shopee,GCash,Christmas (ber months)
+C0719,Dindo Villanueva,Male,22,Legazpi City,Bicol,171,81,42,723,70,19,TikTok Shop,GCash,Payday (15th and 30th)
+C0720,Dindo Reyes,Male,57,Iloilo City,Western Visayas,845,25,11,3208,26,44,Palengke,Cash,Payday (15th and 30th)
+C0721,Paolo Salazar,Male,56,Davao City,Davao,320,31,20,976,18,66,Puregold,Cash,Back to school
+C0722,Marites Cruz,Female,59,Calamba,Calabarzon,267,21,13,640,6,18,SM Mall,Cash,Payday (15th and 30th)
+C0723,Miguel Villanueva,Male,22,Calamba,Calabarzon,1161,81,30,2801,73,15,TikTok Shop,GCash,Christmas (ber months)
+C0724,Andrea Macaraeg,Female,19,Baguio City,Cordillera,221,73,37,555,92,14,TikTok Shop,GCash,Payday (15th and 30th)
+C0725,Christian Castillo,Male,30,Tacloban City,Eastern Visayas,698,55,14,1221,22,24,Puregold,Cash,Christmas (ber months)
+C0726,Maria Dela Cruz,Female,24,Lucena City,Calabarzon,282,74,41,589,75,12,Shopee,Credit card,Back to school
+C0727,Renato Macaraeg,Male,40,Davao City,Davao,593,39,14,1439,26,27,Sari-sari store,Cash,Christmas (ber months)
+C0728,Carlo Mendoza,Male,30,Baguio City,Cordillera,1251,87,31,3419,47,1,Palengke,Debit card,Payday (15th and 30th)
+C0729,Liza Macaraeg,Female,20,Iloilo City,Western Visayas,205,86,34,691,64,13,TikTok Shop,GCash,Payday (15th and 30th)
+C0730,Andrea Panganiban,Female,47,Cebu City,Central Visayas,397,52,24,1498,47,36,TikTok Shop,Cash on delivery,Payday (15th and 30th)
+C0731,Jasmine Villanueva,Female,45,Baguio City,Cordillera,1248,19,10,2307,32,68,Palengke,Cash,Payday (15th and 30th)
+C0732,Divina Mendoza,Female,28,San Fernando,Central Luzon,192,74,29,870,58,13,Lazada,GCash,Payday (15th and 30th)
+C0733,Carlo Cruz,Male,52,Zamboanga City,Zamboanga Peninsula,243,39,11,710,18,59,Puregold,Cash,Payday (15th and 30th)
+C0734,Maria Panganiban,Female,63,Quezon City,NCR,432,30,10,585,12,55,SM Mall,Debit card,Back to school
+C0735,Joshua Bautista,Male,20,Zamboanga City,Zamboanga Peninsula,217,74,33,515,77,6,Shopee,GCash,Payday (15th and 30th)
+C0736,Jasmine Santos,Female,50,Tacloban City,Eastern Visayas,1168,28,9,1849,29,91,SM Mall,GCash,Christmas (ber months)
+C0737,Carlo Panganiban,Male,63,Legazpi City,Bicol,352,18,16,299,4,58,SM Mall,GCash,Payday (15th and 30th)
+C0738,Maria Castillo,Female,47,Cagayan de Oro,Northern Mindanao,1120,33,9,3004,34,91,Sari-sari store,Cash,Payday (15th and 30th)
+C0739,Liza Navarro,Female,26,Quezon City,NCR,265,58,28,381,74,12,TikTok Shop,GCash,Double-date sales
+C0740,Bea Salazar,Female,51,Legazpi City,Bicol,599,38,23,1004,54,46,Shopee,GCash,Payday (15th and 30th)
+C0741,Maria Santos,Female,62,Calamba,Calabarzon,845,21,10,3225,18,77,Sari-sari store,Cash,Payday (15th and 30th)
+C0742,Dindo Reyes,Male,46,Legazpi City,Bicol,201,28,17,621,12,58,SM Mall,GCash,Payday (15th and 30th)
+C0743,Jericho Aquino,Male,38,Quezon City,NCR,504,48,18,1114,47,51,Puregold,Cash,Payday (15th and 30th)
+C0744,Paolo Santos,Male,35,Naga City,Bicol,458,41,15,1020,38,56,Sari-sari store,Debit card,Payday (15th and 30th)
+C0745,Mark Dela Cruz,Male,18,San Fernando,Central Luzon,271,76,43,555,62,16,Lazada,Maya,Back to school
+C0746,Angelica Salazar,Female,35,Zamboanga City,Zamboanga Peninsula,865,86,34,3896,55,10,Lazada,GCash,Payday (15th and 30th)
+C0747,Divina Flores,Female,50,Zamboanga City,Zamboanga Peninsula,279,17,9,1133,6,50,SM Mall,GCash,Payday (15th and 30th)
+C0748,Divina Flores,Female,39,Zamboanga City,Zamboanga Peninsula,1097,21,11,2967,21,43,Palengke,Cash,Payday (15th and 30th)
+C0749,Miguel Santos,Male,37,Calamba,Calabarzon,665,45,28,1134,45,52,Palengke,GCash,Christmas (ber months)
+C0750,Arnel Garcia,Male,21,Calamba,Calabarzon,186,87,35,877,83,4,Lazada,GCash,Payday (15th and 30th)
+C0751,Mark Panganiban,Male,64,Iloilo City,Western Visayas,367,45,19,425,16,55,Palengke,Cash,Payday (15th and 30th)
+C0752,Divina Cruz,Female,40,Zamboanga City,Zamboanga Peninsula,500,35,32,1408,43,28,Sari-sari store,Cash,Back to school
+C0753,Dindo Dela Cruz,Male,25,Davao City,Davao,434,53,28,1121,51,19,Puregold,Cash,Back to school
+C0754,Marites Santos,Female,47,Calamba,Calabarzon,342,26,15,514,7,37,SM Mall,GCash,Payday (15th and 30th)
+C0755,Princess Panganiban,Female,23,Tacloban City,Eastern Visayas,269,85,48,754,86,22,TikTok Shop,Maya,Town fiesta
+C0756,Andrea Bautista,Female,38,Baguio City,Cordillera,700,34,24,1493,27,38,Palengke,Cash,Payday (15th and 30th)
+C0757,Joy Ramos,Female,25,Manila,NCR,289,79,23,712,74,14,Shopee,Cash on delivery,Payday (15th and 30th)
+C0758,Liza Dela Cruz,Female,29,Baguio City,Cordillera,887,85,34,3555,66,11,Shopee,Cash on delivery,Payday (15th and 30th)
+C0759,Bea Navarro,Female,28,San Fernando,Central Luzon,869,79,38,3848,66,10,TikTok Shop,GCash,Christmas (ber months)
+C0760,Jasmine Panganiban,Female,27,Cagayan de Oro,Northern Mindanao,808,78,27,2988,37,15,TikTok Shop,Cash on delivery,Town fiesta
+C0761,Ramon Salazar,Male,37,Tacloban City,Eastern Visayas,428,47,15,1523,46,32,Puregold,Cash,Town fiesta
+C0762,Nathaniel Villanueva,Male,48,Daet,Bicol,836,9,11,3199,26,26,Shopee,Credit card,Double-date sales
+C0763,Renato Reyes,Male,39,Tacloban City,Eastern Visayas,1296,82,32,2462,58,25,Shopee,GCash,Christmas (ber months)
+C0764,Joshua Navarro,Male,67,Lucena City,Calabarzon,297,31,16,892,13,54,Palengke,Cash,Payday (15th and 30th)
+C0765,Carlo Macaraeg,Male,45,Quezon City,NCR,896,35,11,3987,22,52,SM Mall,Cash,Payday (15th and 30th)
+C0766,Ramon Santos,Male,34,San Fernando,Central Luzon,561,52,20,1207,50,39,Shopee,Credit card,Christmas (ber months)
+C0767,Camille Salazar,Female,59,Zamboanga City,Zamboanga Peninsula,299,20,18,1066,6,43,Palengke,Cash,Back to school
+C0768,Jose Bautista,Male,21,Daet,Bicol,248,77,31,535,63,16,Sari-sari store,GCash,Christmas (ber months)
+C0769,Camille Aquino,Female,34,Baguio City,Cordillera,1257,88,39,2987,62,8,Lazada,Cash on delivery,Christmas (ber months)
+C0770,Ramon Dela Cruz,Male,32,Calamba,Calabarzon,1257,82,28,2203,60,27,TikTok Shop,GCash,Back to school
+C0771,Marites Flores,Female,48,Cagayan de Oro,Northern Mindanao,630,46,15,956,38,32,SM Mall,Cash,Payday (15th and 30th)
+C0772,Camille Macaraeg,Female,44,Manila,NCR,769,50,14,893,42,39,Shopee,Credit card,Town fiesta
+C0773,Joy Navarro,Female,55,Davao City,Davao,234,20,13,917,15,47,Sari-sari store,Cash,Christmas (ber months)
+C0774,Marites Ramos,Female,46,Cagayan de Oro,Northern Mindanao,505,50,25,1566,50,21,Puregold,Cash,Payday (15th and 30th)
+C0775,Marites Navarro,Female,45,Naga City,Bicol,642,56,26,1613,36,17,Sari-sari store,Cash,Town fiesta
+C0776,Joy Aquino,Female,44,Tacloban City,Eastern Visayas,1154,18,7,2842,14,50,Sari-sari store,GCash,Christmas (ber months)
+C0777,Rhea Ramos,Female,61,Tacloban City,Eastern Visayas,293,30,10,762,6,49,Puregold,Debit card,Town fiesta
+C0778,Carlo Villanueva,Male,18,Davao City,Davao,230,72,37,617,76,13,Shopee,Cash on delivery,Payday (15th and 30th)
+C0779,Angelica Aquino,Female,41,Zamboanga City,Zamboanga Peninsula,411,51,31,1561,48,31,Sari-sari store,GCash,Back to school
+C0780,Princess Mendoza,Female,34,Tacloban City,Eastern Visayas,681,54,16,1698,32,44,Puregold,Cash,Payday (15th and 30th)
+C0781,Rowena Garcia,Female,47,Davao City,Davao,1062,33,10,1917,24,46,Puregold,GCash,Payday (15th and 30th)
+C0782,Princess Cruz,Female,47,Iloilo City,Western Visayas,1201,34,10,3140,34,61,Shopee,Credit card,Double-date sales
+C0783,Camille Ramos,Female,35,Lucena City,Calabarzon,889,81,24,3399,56,13,Shopee,GCash,Payday (15th and 30th)
+C0784,Rhea Mendoza,Female,25,Davao City,Davao,203,64,42,422,77,14,TikTok Shop,Cash on delivery,Double-date sales
+C0785,Andrea Manalo,Female,35,Iloilo City,Western Visayas,1128,74,26,3754,55,27,SM Mall,Cash,Christmas (ber months)
+C0786,Camille Manalo,Female,21,Iloilo City,Western Visayas,533,52,22,1288,56,39,Shopee,Credit card,Christmas (ber months)
+C0787,Jose Villanueva,Male,25,Zamboanga City,Zamboanga Peninsula,218,75,46,599,54,8,Sari-sari store,GCash,Payday (15th and 30th)
+C0788,Princess Flores,Female,56,Tacloban City,Eastern Visayas,949,10,9,3527,50,65,Lazada,Cash on delivery,Payday (15th and 30th)
+C0789,Mark Panganiban,Male,51,Quezon City,NCR,277,30,11,769,11,57,Sari-sari store,GCash,Payday (15th and 30th)
+C0790,Princess Villanueva,Female,66,Lucena City,Calabarzon,377,18,7,424,7,40,Sari-sari store,Debit card,Christmas (ber months)
+C0791,Kristine Dela Cruz,Female,22,Lucena City,Calabarzon,164,70,41,457,77,1,Shopee,GCash,Christmas (ber months)
+C0792,Rhea Ramos,Female,28,Legazpi City,Bicol,626,42,18,1402,49,41,TikTok Shop,GCash,Town fiesta
+C0793,Miguel Flores,Male,55,Naga City,Bicol,188,34,12,1133,9,23,Palengke,Cash,Town fiesta
+C0794,Carlo Macaraeg,Male,18,Tacloban City,Eastern Visayas,152,62,39,975,72,14,Puregold,Cash,Payday (15th and 30th)
+C0795,Andrea Cruz,Female,35,Tacloban City,Eastern Visayas,447,48,25,1410,45,24,Sari-sari store,Cash,Payday (15th and 30th)
+C0796,Juan Macaraeg,Male,18,Legazpi City,Bicol,622,49,25,1074,43,16,Lazada,GCash,Double-date sales
+C0797,Divina Flores,Female,32,Quezon City,NCR,366,36,16,1431,32,40,Palengke,Cash,Back to school
+C0798,Jasmine Abad,Female,31,Cagayan de Oro,Northern Mindanao,871,95,25,2182,68,12,Shopee,Maya,Payday (15th and 30th)
+C0799,Angelica Flores,Female,29,Davao City,Davao,558,45,15,1456,45,31,SM Mall,Cash,Christmas (ber months)
+C0800,Liza Manalo,Female,27,San Fernando,Central Luzon,730,84,38,3904,60,25,Lazada,Cash on delivery,Payday (15th and 30th)
+C0801,Bea Mendoza,Female,40,Zamboanga City,Zamboanga Peninsula,443,46,22,881,49,43,Palengke,Cash,Back to school
+C0802,Andrea Navarro,Female,34,Lucena City,Calabarzon,877,33,9,2849,27,59,Lazada,Cash on delivery,Payday (15th and 30th)
+C0803,Christian Garcia,Male,33,Davao City,Davao,1130,75,21,2594,52,29,Puregold,GCash,Payday (15th and 30th)
+C0804,Liza Dela Cruz,Female,60,Zamboanga City,Zamboanga Peninsula,702,17,10,2894,38,74,TikTok Shop,Maya,Double-date sales
+C0805,Joshua Navarro,Male,39,San Fernando,Central Luzon,592,50,23,1527,54,46,Shopee,GCash,Payday (15th and 30th)
+C0806,Jericho Bautista,Male,32,Legazpi City,Bicol,871,91,38,2684,55,13,TikTok Shop,GCash,Town fiesta
+C0807,Bea Reyes,Female,34,Lucena City,Calabarzon,1099,88,28,3422,41,10,TikTok Shop,GCash,Christmas (ber months)
+C0808,Princess Abad,Female,49,Baguio City,Cordillera,1236,25,8,2814,18,95,Palengke,Cash,Christmas (ber months)
+C0809,Angelica Abad,Female,54,Lucena City,Calabarzon,451,52,21,1312,56,43,Lazada,GCash,Christmas (ber months)
+C0810,Rowena Flores,Female,35,Naga City,Bicol,500,57,16,1005,54,45,Palengke,Cash,Back to school
+C0811,Jasmine Mendoza,Female,25,Legazpi City,Bicol,276,57,46,705,71,19,Lazada,Maya,Christmas (ber months)
+C0812,Maria Flores,Female,37,Zamboanga City,Zamboanga Peninsula,1358,31,5,3253,17,105,Puregold,Cash,Payday (15th and 30th)
+C0813,Arnel Reyes,Male,49,Quezon City,NCR,475,46,16,661,39,17,TikTok Shop,Cash on delivery,Christmas (ber months)
+C0814,Rowena Flores,Female,64,San Fernando,Central Luzon,376,29,10,813,21,61,SM Mall,Cash,Christmas (ber months)
+C0815,Andrea Castillo,Female,39,Manila,NCR,1150,58,34,2132,79,16,Shopee,GCash,Back to school
+C0816,Kristine Flores,Female,24,Davao City,Davao,324,75,39,822,86,8,TikTok Shop,GCash,Payday (15th and 30th)
+C0817,Christian Aquino,Male,63,Naga City,Bicol,275,21,14,691,6,49,SM Mall,Cash,Back to school
+C0818,Jericho Garcia,Male,47,Lucena City,Calabarzon,916,29,17,2917,40,65,Sari-sari store,Cash,Back to school
+C0819,Renato Salazar,Male,51,San Fernando,Central Luzon,1451,20,6,4005,10,93,SM Mall,Cash,Payday (15th and 30th)
+C0820,Angelica Aquino,Female,54,Davao City,Davao,311,27,14,625,5,59,Palengke,Cash,Christmas (ber months)
+C0821,Angelica Salazar,Female,33,Manila,NCR,1081,69,35,3761,63,23,Shopee,GCash,Christmas (ber months)
+C0822,Liza Villanueva,Female,28,Iloilo City,Western Visayas,948,89,45,2417,45,7,TikTok Shop,Credit card,Back to school
+C0823,Jasmine Reyes,Female,36,Davao City,Davao,1193,68,37,4044,60,19,Lazada,GCash,Christmas (ber months)
+C0824,Kristine Dela Cruz,Female,60,Cebu City,Central Visayas,258,34,12,670,9,49,Palengke,GCash,Payday (15th and 30th)
+C0825,Miguel Flores,Male,39,Davao City,Davao,562,39,22,1261,37,50,Sari-sari store,Cash,Payday (15th and 30th)
+C0826,Jasmine Panganiban,Female,40,Zamboanga City,Zamboanga Peninsula,518,48,21,1161,34,50,SM Mall,Cash,Payday (15th and 30th)
+C0827,Marites Manalo,Female,47,Calamba,Calabarzon,831,25,9,2752,32,33,Sari-sari store,Cash,Christmas (ber months)
+C0828,Maria Reyes,Female,42,Manila,NCR,588,42,28,1092,55,34,Lazada,GCash,Town fiesta
+C0829,Maria Salazar,Female,61,Calamba,Calabarzon,274,38,15,515,6,85,Palengke,Cash,Payday (15th and 30th)
+C0830,Paolo Garcia,Male,36,Manila,NCR,507,47,23,1133,59,31,Shopee,GCash,Payday (15th and 30th)
+C0831,Arnel Navarro,Male,42,Daet,Bicol,1068,23,10,3718,19,95,Puregold,GCash,Payday (15th and 30th)
+C0832,Camille Villanueva,Female,47,Iloilo City,Western Visayas,871,27,11,3354,18,77,SM Mall,Cash,Town fiesta
+C0833,Paolo Mendoza,Male,49,Calamba,Calabarzon,425,51,19,1661,44,46,Palengke,Cash,Christmas (ber months)
+C0834,Paolo Aquino,Male,30,Davao City,Davao,462,48,15,1226,57,21,Palengke,Cash,Back to school
+C0835,Joshua Dela Cruz,Male,34,Iloilo City,Western Visayas,641,45,18,1441,30,29,Sari-sari store,GCash,Payday (15th and 30th)
+C0836,Marites Navarro,Female,44,Quezon City,NCR,1076,28,13,2341,30,48,Puregold,GCash,Payday (15th and 30th)
+C0837,Juan Flores,Male,26,Manila,NCR,226,68,18,587,78,15,Shopee,Maya,Double-date sales
+C0838,Rowena Navarro,Female,45,Iloilo City,Western Visayas,461,45,19,1537,40,41,SM Mall,Cash,Christmas (ber months)
+C0839,Dindo Villanueva,Male,32,Manila,NCR,1107,94,24,2581,53,14,Lazada,Credit card,Payday (15th and 30th)
+C0840,Angelica Navarro,Female,38,Calamba,Calabarzon,954,75,35,4066,52,25,Sari-sari store,GCash,Payday (15th and 30th)
+C0841,Rowena Villanueva,Female,26,Daet,Bicol,226,69,35,808,86,13,Shopee,GCash,Payday (15th and 30th)
+C0842,Rodel Castillo,Male,33,San Fernando,Central Luzon,366,41,8,1647,52,27,TikTok Shop,Credit card,Back to school
+C0843,Juan Aquino,Male,53,Baguio City,Cordillera,1131,37,6,2019,39,61,Palengke,GCash,Payday (15th and 30th)
+C0844,Paolo Castillo,Male,20,Tacloban City,Eastern Visayas,251,58,45,634,74,12,TikTok Shop,GCash,Double-date sales
+C0845,Rodel Santos,Male,57,Naga City,Bicol,630,27,10,2928,36,50,Puregold,Cash,Christmas (ber months)
+C0846,Maria Aquino,Female,42,Daet,Bicol,895,90,28,3304,61,12,Puregold,Cash,Back to school
+C0847,Divina Bautista,Female,26,Tacloban City,Eastern Visayas,209,62,44,719,47,6,Puregold,Cash,Payday (15th and 30th)
+C0848,Jose Villanueva,Male,40,Iloilo City,Western Visayas,1327,65,22,3189,50,17,Sari-sari store,Cash,Back to school
+C0849,Rowena Reyes,Female,38,Tacloban City,Eastern Visayas,1471,82,30,3269,74,22,Shopee,Maya,Payday (15th and 30th)
+C0850,Princess Flores,Female,29,Daet,Bicol,175,75,40,498,89,21,Lazada,Cash on delivery,Christmas (ber months)
+C0851,Carlo Panganiban,Male,47,Cebu City,Central Visayas,903,34,14,3794,38,70,SM Mall,Cash,Christmas (ber months)
+C0852,Rodel Villanueva,Male,26,Zamboanga City,Zamboanga Peninsula,246,71,30,724,80,7,Lazada,GCash,Christmas (ber months)
+C0853,Maria Reyes,Female,32,Tacloban City,Eastern Visayas,1065,74,32,2959,52,28,Shopee,Maya,Town fiesta
+C0854,Joshua Flores,Male,53,Baguio City,Cordillera,1162,14,9,2940,20,63,Sari-sari store,Debit card,Town fiesta
+C0855,Rodel Cruz,Male,61,Baguio City,Cordillera,387,19,4,376,14,23,Sari-sari store,Cash,Payday (15th and 30th)
+C0856,Christian Panganiban,Male,30,Manila,NCR,249,77,40,677,74,14,Lazada,Credit card,Payday (15th and 30th)
+C0857,Rowena Cruz,Female,24,Daet,Bicol,177,69,38,556,80,18,TikTok Shop,GCash,Town fiesta
+C0858,Jasmine Villanueva,Female,24,Iloilo City,Western Visayas,269,86,56,704,81,11,Lazada,Maya,Christmas (ber months)
+C0859,Jericho Aquino,Male,42,San Fernando,Central Luzon,877,24,5,3199,33,41,Lazada,GCash,Christmas (ber months)
+C0860,Angelica Cruz,Female,48,Baguio City,Cordillera,754,43,11,3047,48,93,Shopee,Credit card,Christmas (ber months)
+C0861,Jasmine Mendoza,Female,40,Cagayan de Oro,Northern Mindanao,1026,72,31,3918,47,8,Palengke,Cash,Back to school
+C0862,Dindo Garcia,Male,33,Iloilo City,Western Visayas,1327,83,30,4112,63,21,Shopee,Credit card,Payday (15th and 30th)
+C0863,Paolo Navarro,Male,45,Zamboanga City,Zamboanga Peninsula,587,53,13,1232,24,44,Puregold,Cash,Back to school
+C0864,Paolo Macaraeg,Male,25,Naga City,Bicol,249,67,33,469,73,11,Palengke,Cash,Payday (15th and 30th)
+C0865,Joy Villanueva,Female,37,Zamboanga City,Zamboanga Peninsula,493,49,15,1184,20,33,Sari-sari store,Cash,Town fiesta
+C0866,Carlo Abad,Male,46,San Fernando,Central Luzon,1013,29,10,2268,38,57,Puregold,Cash,Back to school
+C0867,Rodel Cruz,Male,23,Manila,NCR,217,65,33,647,63,7,Lazada,GCash,Payday (15th and 30th)
+C0868,Rowena Castillo,Female,59,San Fernando,Central Luzon,540,47,19,1485,51,42,Lazada,GCash,Double-date sales
+C0869,Paolo Ramos,Male,27,Daet,Bicol,209,91,42,698,55,12,Puregold,Cash,Payday (15th and 30th)
+C0870,Rowena Mendoza,Female,51,Cagayan de Oro,Northern Mindanao,1220,34,10,2766,29,82,SM Mall,Cash,Payday (15th and 30th)
+C0871,Jericho Abad,Male,27,Cebu City,Central Visayas,174,70,22,729,82,16,Shopee,Cash on delivery,Christmas (ber months)
+C0872,Liza Salazar,Female,36,Daet,Bicol,563,54,25,1410,52,27,Puregold,Cash,Town fiesta
+C0873,Dindo Cruz,Male,18,Cagayan de Oro,Northern Mindanao,184,75,38,760,89,10,TikTok Shop,Maya,Payday (15th and 30th)
+C0874,Princess Mendoza,Female,45,Manila,NCR,531,55,19,1325,28,41,SM Mall,GCash,Back to school
+C0875,Jose Abad,Male,23,Naga City,Bicol,159,81,39,607,87,3,Lazada,Cash on delivery,Payday (15th and 30th)
+C0876,Maria Macaraeg,Female,26,Cebu City,Central Visayas,792,90,28,3978,75,14,TikTok Shop,Maya,Payday (15th and 30th)
+C0877,Christian Flores,Male,44,Naga City,Bicol,1113,30,3,3479,33,63,Lazada,GCash,Payday (15th and 30th)
+C0878,Jasmine Manalo,Female,30,San Fernando,Central Luzon,1053,91,30,2540,50,14,Lazada,Maya,Christmas (ber months)
+C0879,Miguel Macaraeg,Male,32,Tacloban City,Eastern Visayas,1256,84,25,3037,51,5,Palengke,Cash,Payday (15th and 30th)
+C0880,Andrea Salazar,Female,20,Naga City,Bicol,1195,90,33,2887,49,15,Sari-sari store,Cash,Payday (15th and 30th)
+C0881,Althea Flores,Female,20,Tacloban City,Eastern Visayas,309,82,35,873,83,11,Lazada,GCash,Payday (15th and 30th)
+C0882,Jasmine Bautista,Female,29,San Fernando,Central Luzon,870,71,19,3390,47,20,Palengke,Cash,Payday (15th and 30th)
+C0883,Marites Villanueva,Female,36,Lucena City,Calabarzon,547,39,21,1451,31,28,TikTok Shop,GCash,Town fiesta
+C0884,Carlo Flores,Male,31,Calamba,Calabarzon,981,73,33,3263,70,11,TikTok Shop,Cash on delivery,Christmas (ber months)
+C0885,Juan Panganiban,Male,35,Daet,Bicol,1126,87,33,3423,80,20,Shopee,GCash,Town fiesta
+C0886,Althea Mendoza,Female,39,Legazpi City,Bicol,1102,73,35,3964,48,23,SM Mall,GCash,Christmas (ber months)
+C0887,Joshua Ramos,Male,44,Lucena City,Calabarzon,509,57,17,1830,54,33,TikTok Shop,Credit card,Payday (15th and 30th)
+C0888,Renato Santos,Male,28,Cagayan de Oro,Northern Mindanao,959,93,26,3494,37,8,SM Mall,Cash,Payday (15th and 30th)
+C0889,Mark Navarro,Male,29,Baguio City,Cordillera,352,87,53,455,81,17,Lazada,Maya,Payday (15th and 30th)
+C0890,Ramon Ramos,Male,48,Legazpi City,Bicol,512,56,29,1203,55,29,Sari-sari store,Cash,Back to school
+C0891,Althea Abad,Female,50,Tacloban City,Eastern Visayas,551,61,15,1203,34,37,Lazada,GCash,Christmas (ber months)
+C0892,Jose Garcia,Male,53,Manila,NCR,1336,20,12,2735,23,61,Palengke,Cash,Payday (15th and 30th)
+C0893,Jasmine Flores,Female,21,Davao City,Davao,357,72,29,610,78,8,Shopee,GCash,Payday (15th and 30th)
+C0894,Camille Navarro,Female,51,Tacloban City,Eastern Visayas,301,49,16,617,13,21,Palengke,GCash,Payday (15th and 30th)
+C0895,Jasmine Aquino,Female,27,Cagayan de Oro,Northern Mindanao,1131,80,36,3785,44,26,TikTok Shop,GCash,Town fiesta
+C0896,Paolo Bautista,Male,25,Iloilo City,Western Visayas,1002,79,29,2865,70,10,Lazada,GCash,Town fiesta
+C0897,Christian Ramos,Male,40,Naga City,Bicol,1112,77,32,3335,62,9,Lazada,GCash,Double-date sales
+C0898,Miguel Salazar,Male,60,San Fernando,Central Luzon,363,34,15,621,0,27,SM Mall,GCash,Payday (15th and 30th)
+C0899,Carlo Bautista,Male,27,Manila,NCR,191,77,37,888,68,5,TikTok Shop,Maya,Town fiesta
+C0900,Arnel Reyes,Male,57,Davao City,Davao,457,40,12,1009,56,36,Puregold,Cash,Payday (15th and 30th)
+C0901,Jose Aquino,Male,55,Legazpi City,Bicol,991,19,4,3395,25,54,Shopee,Maya,Town fiesta
+C0902,Miguel Garcia,Male,20,Manila,NCR,233,93,44,937,66,1,TikTok Shop,Cash on delivery,Payday (15th and 30th)
+C0903,Kristine Abad,Female,46,Davao City,Davao,1138,21,4,2560,35,45,Puregold,Cash,Town fiesta
+C0904,Arnel Abad,Male,43,Cebu City,Central Visayas,828,26,9,3380,24,106,SM Mall,Cash,Payday (15th and 30th)
+C0905,Jose Macaraeg,Male,26,Daet,Bicol,367,73,36,684,85,25,Lazada,GCash,Christmas (ber months)
+C0906,Divina Manalo,Female,28,Davao City,Davao,213,72,37,434,83,15,TikTok Shop,Maya,Town fiesta
+C0907,Angelica Flores,Female,30,Quezon City,NCR,1159,82,28,2315,60,11,TikTok Shop,Cash on delivery,Back to school
+C0908,Rhea Bautista,Female,60,Iloilo City,Western Visayas,1171,34,11,2586,28,90,Sari-sari store,Cash,Payday (15th and 30th)
+C0909,Princess Abad,Female,43,Cebu City,Central Visayas,1011,93,27,2703,51,26,Palengke,Cash,Payday (15th and 30th)
+C0910,Divina Salazar,Female,29,Cebu City,Central Visayas,1272,96,35,3088,53,15,Sari-sari store,GCash,Payday (15th and 30th)
+C0911,Kristine Salazar,Female,61,Manila,NCR,325,19,15,685,11,58,Palengke,Cash,Town fiesta
+C0912,Camille Navarro,Female,21,Manila,NCR,325,88,38,918,74,1,TikTok Shop,GCash,Double-date sales
+C0913,Arnel Abad,Male,62,Naga City,Bicol,382,12,15,728,8,66,SM Mall,GCash,Payday (15th and 30th)
+C0914,Joy Mendoza,Female,64,San Fernando,Central Luzon,371,35,12,737,21,53,Puregold,Debit card,Payday (15th and 30th)
+C0915,Rodel Navarro,Male,65,Lucena City,Calabarzon,297,27,16,757,8,61,Palengke,Cash,Payday (15th and 30th)
+C0916,Joshua Dela Cruz,Male,21,Quezon City,NCR,147,72,48,681,54,4,Shopee,GCash,Back to school
+C0917,Marites Villanueva,Female,26,Legazpi City,Bicol,301,82,32,465,63,9,Shopee,GCash,Payday (15th and 30th)
+C0918,Mark Mendoza,Male,45,Tacloban City,Eastern Visayas,649,50,19,1558,39,21,TikTok Shop,Maya,Payday (15th and 30th)
+C0919,Divina Cruz,Female,65,Cagayan de Oro,Northern Mindanao,259,25,15,939,9,57,Puregold,Cash,Payday (15th and 30th)
+C0920,Liza Aquino,Female,51,Quezon City,NCR,530,37,22,1312,47,49,Palengke,Cash,Back to school
+C0921,Carlo Villanueva,Male,49,Manila,NCR,272,56,20,985,42,53,TikTok Shop,Credit card,Double-date sales
+C0922,Althea Ramos,Female,43,Manila,NCR,680,46,18,1670,53,49,SM Mall,Cash,Payday (15th and 30th)
+C0923,Camille Manalo,Female,39,Naga City,Bicol,591,43,15,1277,52,44,TikTok Shop,Cash on delivery,Christmas (ber months)
+C0924,Camille Navarro,Female,53,Tacloban City,Eastern Visayas,321,12,13,665,24,59,Palengke,Cash,Christmas (ber months)
+C0925,Paolo Navarro,Male,50,Cagayan de Oro,Northern Mindanao,390,58,19,1406,48,28,Sari-sari store,Cash,Payday (15th and 30th)
+C0926,Arnel Macaraeg,Male,28,Baguio City,Cordillera,1296,90,34,2841,61,18,Lazada,GCash,Double-date sales
+C0927,Paolo Bautista,Male,40,Daet,Bicol,1034,12,12,2462,20,109,SM Mall,Cash,Payday (15th and 30th)
+C0928,Mark Dela Cruz,Male,36,Quezon City,NCR,629,52,21,1766,47,17,TikTok Shop,GCash,Christmas (ber months)
+C0929,Jericho Reyes,Male,53,Legazpi City,Bicol,278,13,11,794,18,24,Puregold,Cash,Payday (15th and 30th)
+C0930,Juan Ramos,Male,62,Davao City,Davao,403,31,20,680,17,65,Sari-sari store,Cash,Christmas (ber months)
+C0931,Juan Macaraeg,Male,28,Davao City,Davao,339,73,38,679,79,3,TikTok Shop,GCash,Town fiesta
+C0932,Andrea Reyes,Female,26,Quezon City,NCR,179,72,51,656,88,17,Shopee,GCash,Back to school
+C0933,Carlo Salazar,Male,20,Quezon City,NCR,223,67,42,546,65,12,Lazada,GCash,Back to school
+C0934,Bea Manalo,Female,45,Davao City,Davao,907,25,10,3336,33,67,Sari-sari store,Cash,Payday (15th and 30th)
+C0935,Miguel Dela Cruz,Male,25,Naga City,Bicol,361,67,31,564,74,24,Lazada,Credit card,Christmas (ber months)
+C0936,Bea Abad,Female,39,Tacloban City,Eastern Visayas,332,33,22,1477,48,53,Lazada,Cash on delivery,Payday (15th and 30th)
+C0937,Rhea Ramos,Female,36,Zamboanga City,Zamboanga Peninsula,1293,81,34,3451,73,10,Shopee,GCash,Payday (15th and 30th)
+C0938,Rhea Villanueva,Female,32,Manila,NCR,1078,89,29,3861,79,9,TikTok Shop,Cash on delivery,Payday (15th and 30th)
+C0939,Ramon Dela Cruz,Male,58,Tacloban City,Eastern Visayas,237,46,21,571,10,72,Palengke,Cash,Christmas (ber months)
+C0940,Carlo Bautista,Male,34,Iloilo City,Western Visayas,292,74,42,563,65,15,SM Mall,Cash,Payday (15th and 30th)
+C0941,Ramon Mendoza,Male,26,Cagayan de Oro,Northern Mindanao,1198,75,30,2469,51,14,SM Mall,Cash,Payday (15th and 30th)
+C0942,Kristine Mendoza,Female,29,Daet,Bicol,1167,73,25,2395,51,11,TikTok Shop,Cash on delivery,Back to school
+C0943,Joshua Macaraeg,Male,34,Iloilo City,Western Visayas,541,65,18,1415,40,25,Sari-sari store,Cash,Payday (15th and 30th)
+C0944,Liza Villanueva,Female,25,Quezon City,NCR,312,73,45,627,71,21,TikTok Shop,GCash,Payday (15th and 30th)
+C0945,Liza Garcia,Female,37,Davao City,Davao,1077,80,39,2734,47,23,Sari-sari store,GCash,Payday (15th and 30th)
+C0946,Nathaniel Panganiban,Male,32,Davao City,Davao,924,100,24,2804,66,12,Shopee,Credit card,Christmas (ber months)
+C0947,Paolo Cruz,Male,41,Lucena City,Calabarzon,839,19,12,3059,45,56,TikTok Shop,Cash on delivery,Back to school
+C0948,Maria Macaraeg,Female,25,San Fernando,Central Luzon,240,72,44,628,54,18,Palengke,Cash,Payday (15th and 30th)
+C0949,Divina Manalo,Female,25,Baguio City,Cordillera,340,74,39,701,60,11,SM Mall,Cash,Christmas (ber months)
+C0950,Rhea Flores,Female,29,San Fernando,Central Luzon,376,48,27,1578,61,47,SM Mall,Cash,Payday (15th and 30th)
+C0951,Andrea Ramos,Female,59,Davao City,Davao,337,38,10,542,0,50,SM Mall,Cash,Payday (15th and 30th)
+C0952,Divina Bautista,Female,48,Cebu City,Central Visayas,974,19,7,3128,36,91,Sari-sari store,Cash,Payday (15th and 30th)
+C0953,Camille Reyes,Female,40,Tacloban City,Eastern Visayas,948,89,32,3157,61,28,TikTok Shop,Cash on delivery,Double-date sales
+C0954,Carlo Reyes,Male,42,Iloilo City,Western Visayas,982,27,8,3473,36,78,SM Mall,Cash,Payday (15th and 30th)
+C0955,Joy Villanueva,Female,41,Calamba,Calabarzon,956,78,30,2926,63,3,Sari-sari store,Cash,Christmas (ber months)
+C0956,Althea Ramos,Female,38,San Fernando,Central Luzon,1077,87,43,3114,47,29,TikTok Shop,GCash,Christmas (ber months)
+C0957,Kristine Panganiban,Female,25,Quezon City,NCR,1257,83,29,3826,60,24,Puregold,Cash,Back to school
+C0958,Arnel Dela Cruz,Male,56,Manila,NCR,456,38,8,1099,22,13,SM Mall,Cash,Payday (15th and 30th)
+C0959,Marites Macaraeg,Female,46,Naga City,Bicol,217,32,14,622,7,60,Palengke,Debit card,Christmas (ber months)
+C0960,Juan Navarro,Male,35,Legazpi City,Bicol,919,74,28,2818,70,30,TikTok Shop,GCash,Payday (15th and 30th)
+C0961,Camille Cruz,Female,38,Quezon City,NCR,1164,83,26,3127,47,16,TikTok Shop,Credit card,Payday (15th and 30th)
+C0962,Princess Dela Cruz,Female,39,Lucena City,Calabarzon,426,47,20,1399,39,46,Lazada,Cash on delivery,Payday (15th and 30th)
+C0963,Nathaniel Cruz,Male,28,Cebu City,Central Visayas,1110,93,40,3267,64,27,Lazada,GCash,Double-date sales
+C0964,Bea Santos,Female,37,Lucena City,Calabarzon,1146,16,8,3791,12,78,Palengke,Debit card,Town fiesta
+C0965,Althea Panganiban,Female,29,Calamba,Calabarzon,229,78,41,471,64,9,TikTok Shop,Credit card,Christmas (ber months)
+C0966,Princess Villanueva,Female,18,Manila,NCR,212,61,46,731,76,1,Shopee,Credit card,Christmas (ber months)
+C0967,Bea Bautista,Female,19,San Fernando,Central Luzon,306,69,30,756,83,1,Lazada,GCash,Payday (15th and 30th)
+C0968,Divina Reyes,Female,38,Zamboanga City,Zamboanga Peninsula,663,47,16,1632,30,31,TikTok Shop,GCash,Double-date sales
+C0969,Andrea Flores,Female,25,Baguio City,Cordillera,327,70,33,816,81,20,Lazada,GCash,Christmas (ber months)
+C0970,Rowena Aquino,Female,36,Quezon City,NCR,509,47,14,1229,52,57,Shopee,Cash on delivery,Payday (15th and 30th)
+C0971,Joy Santos,Female,36,Lucena City,Calabarzon,539,33,17,1293,45,35,Shopee,Cash on delivery,Christmas (ber months)
+C0972,Juan Navarro,Male,32,Manila,NCR,1161,95,27,3845,47,19,Shopee,GCash,Back to school
+C0973,Miguel Garcia,Male,19,Cagayan de Oro,Northern Mindanao,346,70,38,958,85,16,TikTok Shop,Maya,Payday (15th and 30th)
+C0974,Ramon Abad,Male,37,Quezon City,NCR,1291,82,25,2828,76,11,Shopee,GCash,Back to school
+C0975,Bea Aquino,Female,48,Calamba,Calabarzon,477,57,24,1178,40,54,SM Mall,GCash,Payday (15th and 30th)
+C0976,Divina Dela Cruz,Female,39,San Fernando,Central Luzon,828,76,23,2374,47,20,Lazada,Maya,Payday (15th and 30th)
+C0977,Maria Aquino,Female,48,Tacloban City,Eastern Visayas,252,29,14,645,9,41,Palengke,Debit card,Back to school
+C0978,Christian Navarro,Male,33,Zamboanga City,Zamboanga Peninsula,437,57,12,1162,38,49,Palengke,GCash,Back to school
+C0979,Angelica Macaraeg,Female,24,Lucena City,Calabarzon,235,51,37,515,74,7,Shopee,GCash,Payday (15th and 30th)
+C0980,Marites Abad,Female,48,Cagayan de Oro,Northern Mindanao,508,55,21,1629,55,36,Shopee,GCash,Town fiesta
+C0981,Camille Reyes,Female,20,Davao City,Davao,565,53,14,949,36,13,Palengke,Cash,Christmas (ber months)
+C0982,Ramon Aquino,Male,34,Quezon City,NCR,533,48,15,1540,40,46,Lazada,Cash on delivery,Christmas (ber months)
+C0983,Ramon Garcia,Male,38,Quezon City,NCR,1354,30,9,2136,31,84,Shopee,GCash,Double-date sales
+C0984,Jasmine Reyes,Female,26,Lucena City,Calabarzon,267,71,43,693,77,3,TikTok Shop,GCash,Christmas (ber months)
+C0985,Joy Bautista,Female,43,Lucena City,Calabarzon,446,40,23,1651,52,55,Palengke,Cash,Payday (15th and 30th)
+C0986,Rodel Garcia,Male,48,Cagayan de Oro,Northern Mindanao,1064,13,7,2851,42,97,Sari-sari store,Cash,Christmas (ber months)
+C0987,Ramon Macaraeg,Male,42,Lucena City,Calabarzon,462,32,22,1250,29,32,Sari-sari store,Cash,Town fiesta
+C0988,Jericho Salazar,Male,20,Baguio City,Cordillera,282,75,39,677,79,12,Lazada,GCash,Christmas (ber months)
+C0989,Miguel Manalo,Male,62,Zamboanga City,Zamboanga Peninsula,323,22,17,673,17,45,Sari-sari store,Cash,Christmas (ber months)
+C0990,Juan Navarro,Male,63,Iloilo City,Western Visayas,210,32,13,573,5,61,Palengke,Cash,Town fiesta
+C0991,Christian Mendoza,Male,42,Naga City,Bicol,1290,30,8,2183,50,67,Shopee,Cash on delivery,Payday (15th and 30th)
+C0992,Princess Ramos,Female,37,Naga City,Bicol,1356,84,37,4013,81,13,Shopee,Cash on delivery,Payday (15th and 30th)
+C0993,Jericho Ramos,Male,21,Calamba,Calabarzon,688,61,16,1150,39,24,Lazada,GCash,Payday (15th and 30th)
+C0994,Jose Mendoza,Male,44,Davao City,Davao,1051,19,9,2703,45,75,Lazada,Maya,Christmas (ber months)
+C0995,Mark Ramos,Male,31,Calamba,Calabarzon,1250,83,27,3240,64,7,Shopee,Credit card,Christmas (ber months)
+C0996,Juan Salazar,Male,25,Lucena City,Calabarzon,233,62,31,797,91,13,Lazada,GCash,Double-date sales
+C0997,Arnel Reyes,Male,70,San Fernando,Central Luzon,254,29,21,806,5,64,SM Mall,Cash,Back to school
+C0998,Dindo Garcia,Male,24,Baguio City,Cordillera,354,44,27,1835,41,36,Lazada,GCash,Payday (15th and 30th)
+C0999,Paolo Aquino,Male,38,Naga City,Bicol,1205,87,28,3088,68,26,Lazada,GCash,Christmas (ber months)
+C1000,Arnel Navarro,Male,34,Legazpi City,Bicol,1316,81,35,3054,61,7,Puregold,Cash,Christmas (ber months)
