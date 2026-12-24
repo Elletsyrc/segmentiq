@@ -84,7 +84,7 @@ Figure 2. Groups and Actions
 <img width="1366" height="768" alt="Screenshot (295)" src="https://github.com/user-attachments/assets/20a846dd-3a33-469a-b75c-33f705d282f1" />
 
 Figure 3. Customer List
-<img width="1366" height="768" alt="Screenshot (295)" src="https://github.com/user-attachments/assets/5294468a-df8d-417c-8e6e-540c59cfe0c4" />
+<img width="1366" height="768" alt="Screenshot (300)" src="https://github.com/user-attachments/assets/7ca37825-f463-4b95-a858-f098f5247e43" />
 
 Figure 4. Chart Part One
 <img width="1366" height="768" alt="Screenshot (294)" src="https://github.com/user-attachments/assets/83511254-240c-451c-9ec0-eae6e6e009ba" />
