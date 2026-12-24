@@ -72,8 +72,32 @@ Your file needs these columns:
 
 - All sample customers are **made up**. Don't read them as real facts about anyone.
 - Sales figures in the charts are estimates (purchases x average basket).
-- This is built to run on your own computer. It has no login, so don't host it with real customer data.
+- This is built to run on your own computer.
 - Charts run locally, but the map needs internet.
+
+## Interface
+
+Figure 1. Landing Page
+<img width="1366" height="768" alt="Screenshot (291)" src="https://github.com/user-attachments/assets/16a6f5f1-0a25-4a76-a879-ef2e83961c66" />
+
+Figure 2. Groups and Actions
+<img width="1366" height="768" alt="Screenshot (295)" src="https://github.com/user-attachments/assets/20a846dd-3a33-469a-b75c-33f705d282f1" />
+
+Figure 3. Customer List
+<img width="1366" height="768" alt="Screenshot (295)" src="https://github.com/user-attachments/assets/5294468a-df8d-417c-8e6e-540c59cfe0c4" />
+
+Figure 4. Chart Part One
+<img width="1366" height="768" alt="Screenshot (294)" src="https://github.com/user-attachments/assets/83511254-240c-451c-9ec0-eae6e6e009ba" />
+
+Figure 5. Chart Part Two
+<img width="1366" height="768" alt="Screenshot (297)" src="https://github.com/user-attachments/assets/14a6cd76-d6da-4981-8d2f-acd45d5856f8" />
+
+Figure 6. Chart Part Three
+<img width="1366" height="768" alt="Screenshot (298)" src="https://github.com/user-attachments/assets/edd51436-6929-42fc-a79d-3a8bfdf8abce" />
+
+Figure 7. Chart Part Four
+<img width="1366" height="768" alt="Screenshot (299)" src="https://github.com/user-attachments/assets/5f5ad27d-657d-4353-b69f-311fe5632988" />
+
 
 ## Credits
 
